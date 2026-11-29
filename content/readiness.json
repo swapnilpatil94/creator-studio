@@ -1,34 +1,8 @@
 {
- "generated": "2026-11-28T10:44:15.099Z",
+ "generated": "2026-11-29T10:49:35.465Z",
  "mode": "remote",
- "from": "2026-11-28",
+ "from": "2026-11-29",
  "days": [
-  {
-   "date": "2026-11-28",
-   "cards": [
-    {
-     "id": "w7a21b740",
-     "slug": "gokarna-mahabaleshwar-linga",
-     "title": "गोकर्ण के महाबलेश्वर: रावण के हाथ से छूटा शिवलिंग",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-11-29",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2026-12-12",
+   "cards": [
+    {
+     "id": "w59313956",
+     "slug": "yaksha-prashna-questions",
+     "title": "तालाब का वह रहस्यमय यक्ष: चार भाई मर गए, फिर पूछे गए सवाल",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-11-28",
    "2026-11-29",
    "2026-11-30",
    "2026-12-01",
    "2026-12-02",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "ok": false
  }
