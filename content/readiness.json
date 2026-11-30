@@ -1,34 +1,8 @@
 {
- "generated": "2026-11-29T10:49:35.465Z",
+ "generated": "2026-11-30T12:02:51.421Z",
  "mode": "remote",
- "from": "2026-11-29",
+ "from": "2026-11-30",
  "days": [
-  {
-   "date": "2026-11-29",
-   "cards": [
-    {
-     "id": "w70df6aa0",
-     "slug": "egypt-sekhmet-red-beer",
-     "title": "सेख़मेत ने इंसानों को लगभग खत्म क्यों कर दिया था?",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-11-30",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2026-12-13",
+   "cards": [
+    {
+     "id": "w73f5b97b",
+     "slug": "china-houyi-nine-suns",
+     "title": "हो यी ने नौ सूरज क्यों गिरा दिए, और चंद्रमा की देवी कौन बनी?",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-11-29",
    "2026-11-30",
    "2026-12-01",
    "2026-12-02",
    "2026-12-03",
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
   "ok": false
  }
