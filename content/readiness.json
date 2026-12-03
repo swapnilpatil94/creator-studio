@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-01T19:44:50.558Z",
+ "generated": "2026-12-03T00:52:19.417Z",
  "mode": "remote",
- "from": "2026-12-02",
+ "from": "2026-12-03",
  "days": [
-  {
-   "date": "2026-12-02",
-   "cards": [
-    {
-     "id": "we9635474",
-     "slug": "yayati-puru-youth",
-     "title": "पुरु ने पिता के लिए अपना यौवन क्यों दे दिया?",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-03",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2026-12-16",
+   "cards": [
+    {
+     "id": "w6aa4e18e",
+     "slug": "harishchandra-cremation-ground",
+     "title": "हरिश्चंद्र: बिके हुए राजा की श्मशान की रात",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-02",
    "2026-12-03",
    "2026-12-04",
    "2026-12-05",
    "2026-12-06",
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-09"
   ],
   "ok": false
  }
