@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-03T00:52:19.417Z",
+ "generated": "2026-12-04T03:27:43.540Z",
  "mode": "remote",
- "from": "2026-12-03",
+ "from": "2026-12-04",
  "days": [
-  {
-   "date": "2026-12-03",
-   "cards": [
-    {
-     "id": "w7ca4688c",
-     "slug": "ravana-nalakubara-curse",
-     "title": "रावण पर वह शाप जिसने सीता को बचाया",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-04",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2026-12-17",
+   "cards": [
+    {
+     "id": "wb58c0034",
+     "slug": "rama-sarayu-jal-samadhi",
+     "title": "राम की अंतिम यात्रा: सरयू में उतरता एक राजा",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-03",
    "2026-12-04",
    "2026-12-05",
    "2026-12-06",
    "2026-12-07",
    "2026-12-08",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-10"
   ],
   "ok": false
  }
