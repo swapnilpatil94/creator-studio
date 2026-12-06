@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-05T11:00:27.228Z",
+ "generated": "2026-12-06T10:42:07.201Z",
  "mode": "remote",
- "from": "2026-12-05",
+ "from": "2026-12-06",
  "days": [
-  {
-   "date": "2026-12-05",
-   "cards": [
-    {
-     "id": "wd7099167",
-     "slug": "duryodhana-heaven-brothers-hell",
-     "title": "स्वर्ग में दुर्योधन, नर्क में भाई: युधिष्ठिर के साथ आख़िरी छल",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-06",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2026-12-19",
+   "cards": [
+    {
+     "id": "w1a07b738",
+     "slug": "kunti-promise-karna-five-sons",
+     "title": "कुंती का वह वादा: कर्ण से मिलकर माँगा गया हिसाब",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-05",
    "2026-12-06",
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
    "2026-12-10",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-12"
   ],
   "ok": false
  }
