@@ -1,49 +1,10 @@
 {
  "source": "computed: hindu-panchang (sunrise tithi, New Delhi reference) -- not scraped",
- "generated_at": "2026-11-25T08:58:26.414Z",
- "from": "2026-11-26",
+ "generated_at": "2026-12-06T07:58:39.020Z",
+ "from": "2026-12-07",
  "days": 90,
- "count": 27,
+ "count": 28,
  "events": [
-  {
-   "id": "shani-2026-11-28",
-   "name": "Saturday (Shani-vaar)",
-   "date": "2026-11-28",
-   "tithi": "Panchami",
-   "masa": "Margasira",
-   "tags": [
-    "shani",
-    "hanuman",
-    "saturday"
-   ],
-   "mood": "upay"
-  },
-  {
-   "id": "ekadashi-2026-12-04",
-   "name": "Krishna Ekadashi",
-   "date": "2026-12-04",
-   "tithi": "Ekadasi",
-   "masa": "Margasira",
-   "tags": [
-    "ekadashi",
-    "vishnu",
-    "vrat"
-   ],
-   "mood": "upay"
-  },
-  {
-   "id": "shani-2026-12-05",
-   "name": "Saturday (Shani-vaar)",
-   "date": "2026-12-05",
-   "tithi": "Dvadasi",
-   "masa": "Margasira",
-   "tags": [
-    "shani",
-    "hanuman",
-    "saturday"
-   ],
-   "mood": "upay"
-  },
   {
    "id": "masik-shivratri-2026-12-07",
    "name": "Masik Shivratri",
@@ -355,6 +316,58 @@
     "vrat"
    ],
    "mood": "ananda"
+  },
+  {
+   "id": "shani-2027-02-27",
+   "name": "Saturday (Shani-vaar)",
+   "date": "2027-02-27",
+   "tithi": "Sapthami",
+   "masa": "Phalguna",
+   "tags": [
+    "shani",
+    "hanuman",
+    "saturday"
+   ],
+   "mood": "upay"
+  },
+  {
+   "id": "ekadashi-2027-03-03",
+   "name": "Krishna Ekadashi",
+   "date": "2027-03-03",
+   "tithi": "Ekadasi",
+   "masa": "Phalguna",
+   "tags": [
+    "ekadashi",
+    "vishnu",
+    "vrat"
+   ],
+   "mood": "upay"
+  },
+  {
+   "id": "ekadashi-2027-03-04",
+   "name": "Krishna Ekadashi",
+   "date": "2027-03-04",
+   "tithi": "Ekadasi",
+   "masa": "Phalguna",
+   "tags": [
+    "ekadashi",
+    "vishnu",
+    "vrat"
+   ],
+   "mood": "upay"
+  },
+  {
+   "id": "shani-2027-03-06",
+   "name": "Saturday (Shani-vaar)",
+   "date": "2027-03-06",
+   "tithi": "Trayodasi",
+   "masa": "Phalguna",
+   "tags": [
+    "shani",
+    "hanuman",
+    "saturday"
+   ],
+   "mood": "upay"
   }
  ]
 }

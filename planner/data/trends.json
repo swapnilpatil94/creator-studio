@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-25T08:59:53.127Z",
+ "generated_at": "2026-12-06T08:00:08.488Z",
  "method": "autocomplete = live Google Suggest (free, no key). trendingNow = today's top Google Trends (per-country RSS, free, no key) titles matching this topic's keywords -- expect this to be empty most days, these are evergreen topics not daily-spike news.",
  "topics": [
   {
@@ -11,27 +11,27 @@
    "suggestions": {
     "hi": [
      "गरुड़ पुराण अध्याय 1",
-     "गरुड़ पुराण",
+     "गरुड़ पुराण अध्याय 7",
      "गरुड़ पुराण pdf",
+     "गरुड़ पुराण",
      "गरुड़ पुराण कथा",
      "गरुड़ पुराण के रहस्य",
      "गरुड़ पुराण अध्याय 2",
      "गरुड़ पुराण अध्याय 1 pdf",
      "गरुड़ पुराण सुनाइए",
-     "गरुड़ पुराण के टोटके",
-     "गरुड़ पुराण अध्याय 3"
+     "गरुड़ पुराण के टोटके"
     ],
     "en": [
      "garuda purana",
-     "garuda puranam telugu pdf",
      "garuda puranam",
      "garuda purana pdf",
-     "garuda puranam in english pdf",
-     "garuda puranam telugu",
      "garuda purana original book",
+     "garuda puranam in english pdf",
      "garuda purana english",
-     "garuda purana punishments",
-     "garuda purana sutak rules"
+     "garuda puranam telugu",
+     "garuda purana sutak rules",
+     "garuda purana movie",
+     "garuda puranam tamil"
     ]
    },
    "trending": {
@@ -55,7 +55,7 @@
    "suggestions": {
     "hi": [
      "नरक की कहानी",
-     "नरक चतुर्दशी की कहानी",
+     "नरक चौदस की कहानी",
      "स्वर्ग नरक की कहानी",
      "नरक लोक की कहानी",
      "राजा नरक की कहानी",
@@ -66,6 +66,7 @@
      "yamraj narak",
      "yamraj narak lok",
      "what is yamraj",
+     "yamraj mantra in english",
      "yamraj in english",
      "is dharmaraj and yamraj same"
     ]
@@ -90,27 +91,25 @@
    "suggestions": {
     "hi": [
      "नागलोक कहा है",
-     "नागलोक",
      "नागलोक नागपुर",
+     "नागलोक",
      "नागलोक का इतिहास",
-     "नागलोक का राजा कौन है",
      "नागलोक की कहानी",
-     "नागलोक की नौटंकी",
-     "नागलोक का पर्यायवाची",
-     "नागलोक कुकू टीवी",
-     "नागलोक जाने का रास्ता"
+     "नागलोक की मजबूर बहू",
+     "नागलोक बुद्ध विहार नागपूर",
+     "नागलोक क्या है"
     ],
     "en": [
      "naglok",
-     "nagloko ka rin naman lyrics",
      "nagaloka",
-     "nagloko in english",
      "nagaloka bali",
+     "nagaloka buddhist center",
      "nagaloka bali cave",
      "nagaloka cave",
      "nagalokam",
      "nagaloka bali indonesia",
-     "nagaloka buddhist center"
+     "naglok nagpur",
+     "naglok full episode"
     ]
    },
    "trending": {
@@ -144,15 +143,15 @@
     ],
     "en": [
      "mount kailash mystery",
-     "mount kailash mystery movie",
-     "mount kailash mystery nasa",
      "mount kailash mystery bbc",
      "mount kailash mystery wikipedia",
      "mount kailash mystery in hindi",
-     "mount kailash mystery in tamil",
      "mount kailash mystery in telugu",
+     "mount kailash mystery in tamil",
      "mount kailash mystery lights",
-     "mount kailash mystery book"
+     "mount kailash mystery movie",
+     "mount kailash mystery nasa",
+     "mount kailash mystery youtube"
     ]
    },
    "trending": {
@@ -174,28 +173,28 @@
    ],
    "suggestions": {
     "hi": [
+     "कल्कि अवतार",
      "कल्कि अवतार की तारीख",
      "कल्कि अवतार कब होगा",
-     "कल्कि अवतार",
      "कल्कि अवतार की आयु कितनी होगी",
-     "कल्कि अवतार फोटो",
      "कल्कि अवतार कहा होगा",
+     "कल्कि अवतार फोटो",
      "कल्कि अवतार कब होगा हिंदी",
-     "कल्कि अवतार की तारीख 2026",
      "कल्कि अवतार क्या है",
-     "कल्कि अवतार की पहचान"
+     "कल्कि अवतार की पहचान",
+     "कल्कि अवतार का विवाह"
     ],
     "en": [
      "kalki avatar",
      "kalki avatar of vishnu",
-     "kalki avatar the last airbender",
-     "kalki avatar aang",
+     "kalki avatar is already on earth",
      "kalki avatar story",
-     "kalki avatar movie",
      "kalki avatar and muhammad",
      "kalki avatar images",
-     "kalki avatar aang movie",
-     "kallik avatar aang the last airbender"
+     "kalki avatar of lord vishnu",
+     "kalki avatar movie",
+     "kalki avatar birth chart",
+     "kalki avatar birth place"
     ]
    },
    "trending": {
@@ -231,8 +230,8 @@
     "en": [
      "hindu afterlife",
      "hindu afterlife beliefs",
-     "hindu afterlife name",
      "hindu afterlife explained",
+     "hindu afterlife name",
      "hindu afterlife realms",
      "hindu afterlife god",
      "hindu afterlife theory",
