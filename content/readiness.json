@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-06T10:42:07.201Z",
+ "generated": "2026-12-07T11:55:31.033Z",
  "mode": "remote",
- "from": "2026-12-06",
+ "from": "2026-12-07",
  "days": [
-  {
-   "date": "2026-12-06",
-   "cards": [
-    {
-     "id": "w71729297",
-     "slug": "greek-arachne",
-     "title": "अराक्ने: जिसने देवी एथेना को बुनाई में हरा दिया",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-07",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2026-12-20",
+   "cards": [
+    {
+     "id": "we5656bbf",
+     "slug": "markandeya-sees-universe",
+     "title": "प्रलय के जल में बरगद का पत्ता: मार्कंडेय ने क्या देखा?",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-06",
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
    "2026-12-10",
    "2026-12-11",
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-13"
   ],
   "ok": false
  }
