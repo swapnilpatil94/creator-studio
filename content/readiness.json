@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-07T11:55:31.033Z",
+ "generated": "2026-12-08T13:33:37.243Z",
  "mode": "remote",
- "from": "2026-12-07",
+ "from": "2026-12-08",
  "days": [
-  {
-   "date": "2026-12-07",
-   "cards": [
-    {
-     "id": "w8d682ed7",
-     "slug": "mandodari-untold",
-     "title": "मंदोदरी: रावण की रानी ने उसे बार-बार क्या चेताया?",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-08",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2026-12-21",
+   "cards": [
+    {
+     "id": "w401edb57",
+     "slug": "sita-lava-kusha-uttara-kanda",
+     "title": "सीता का दूसरा वनवास: जो कथा बहुत कम सुनाई जाती है",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-07",
    "2026-12-08",
    "2026-12-09",
    "2026-12-10",
    "2026-12-11",
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-14"
   ],
   "ok": false
  }
