@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-08T13:33:37.243Z",
+ "generated": "2026-12-09T15:15:56.680Z",
  "mode": "remote",
- "from": "2026-12-08",
+ "from": "2026-12-09",
  "days": [
-  {
-   "date": "2026-12-08",
-   "cards": [
-    {
-     "id": "w9d99ff5f",
-     "slug": "mesopotamia-inanna-descent",
-     "title": "इनाना सात दरवाज़ों से पाताल क्यों गईं?",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-09",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2026-12-22",
+   "cards": [
+    {
+     "id": "wfccfccf3",
+     "slug": "slavic-baba-yaga-hut",
+     "title": "बाबा यागा की झोपड़ी मुर्गी के पैरों पर क्यों चलती थी?",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-08",
    "2026-12-09",
    "2026-12-10",
    "2026-12-11",
    "2026-12-12",
    "2026-12-13",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-15"
   ],
   "ok": false
  }
