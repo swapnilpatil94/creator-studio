@@ -1,60 +1,8 @@
 {
- "generated": "2026-12-10T17:06:57.720Z",
+ "generated": "2026-12-11T18:32:13.022Z",
  "mode": "remote",
- "from": "2026-12-10",
+ "from": "2026-12-12",
  "days": [
-  {
-   "date": "2026-12-10",
-   "cards": [
-    {
-     "id": "wb003c2a3",
-     "slug": "trijata-dream",
-     "title": "त्रिजटा का स्वप्न: लंका में सीता की रक्षक कौन थी?",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
-  {
-   "date": "2026-12-11",
-   "cards": [
-    {
-     "id": "w9303a66c",
-     "slug": "celtic-cuchulainn-geis",
-     "title": "कू शुलैन ने दो कसमें क्यों तोड़ीं, और इससे उसकी मौत कैसे हुई?",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-12",
    "cards": [
@@ -366,6 +314,58 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2026-12-24",
+   "cards": [
+    {
+     "id": "w682e9b37",
+     "slug": "ahalya-not-stone-valmiki",
+     "title": "क्या अहल्या सचमुच पत्थर बनी थीं? वाल्मीकि क्या कहते हैं",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
+  },
+  {
+   "date": "2026-12-25",
+   "cards": [
+    {
+     "id": "w47f85e7b",
+     "slug": "norse-thor-utgard-illusion",
+     "title": "थोर तीन मुकाबले क्यों हारा? वे असल में क्या थे",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-10",
-   "2026-12-11",
    "2026-12-12",
    "2026-12-13",
    "2026-12-14",
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18"
   ],
   "ok": false
  }
