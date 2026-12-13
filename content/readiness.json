@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-12T17:10:20.277Z",
+ "generated": "2026-12-13T16:26:15.106Z",
  "mode": "remote",
- "from": "2026-12-12",
+ "from": "2026-12-13",
  "days": [
-  {
-   "date": "2026-12-12",
-   "cards": [
-    {
-     "id": "w59313956",
-     "slug": "yaksha-prashna-questions",
-     "title": "तालाब का वह रहस्यमय यक्ष: चार भाई मर गए, फिर पूछे गए सवाल",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-13",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2026-12-26",
+   "cards": [
+    {
+     "id": "wec3f0b07",
+     "slug": "ghatotkacha-night-karna-shakti",
+     "title": "घटोत्कच की वह रात: जब कृष्ण मुस्कुराए और पांडव रोए",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-12",
    "2026-12-13",
    "2026-12-14",
    "2026-12-15",
    "2026-12-16",
    "2026-12-17",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-19"
   ],
   "ok": false
  }
