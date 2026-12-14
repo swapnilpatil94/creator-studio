@@ -1,49 +1,10 @@
 {
  "source": "computed: hindu-panchang (sunrise tithi, New Delhi reference) -- not scraped",
- "generated_at": "2026-12-06T07:58:39.020Z",
- "from": "2026-12-07",
+ "generated_at": "2026-12-14T14:41:59.392Z",
+ "from": "2026-12-15",
  "days": 90,
  "count": 28,
  "events": [
-  {
-   "id": "masik-shivratri-2026-12-07",
-   "name": "Masik Shivratri",
-   "date": "2026-12-07",
-   "tithi": "Chaturdasi",
-   "masa": "Margasira",
-   "tags": [
-    "masikshivratri",
-    "shiva",
-    "rahasya"
-   ],
-   "mood": "rahasya"
-  },
-  {
-   "id": "amavasya-2026-12-08",
-   "name": "Amavasya (No Moon)",
-   "date": "2026-12-08",
-   "tithi": "Amavasya",
-   "masa": "Margasira",
-   "tags": [
-    "amavasya",
-    "pitru",
-    "naraka"
-   ],
-   "mood": "bhay"
-  },
-  {
-   "id": "shani-2026-12-12",
-   "name": "Saturday (Shani-vaar)",
-   "date": "2026-12-12",
-   "tithi": "Thadiya",
-   "masa": "Margasira",
-   "tags": [
-    "shani",
-    "hanuman",
-    "saturday"
-   ],
-   "mood": "upay"
-  },
   {
    "id": "shani-2026-12-19",
    "name": "Saturday (Shani-vaar)",
@@ -361,6 +322,45 @@
    "name": "Saturday (Shani-vaar)",
    "date": "2027-03-06",
    "tithi": "Trayodasi",
+   "masa": "Phalguna",
+   "tags": [
+    "shani",
+    "hanuman",
+    "saturday"
+   ],
+   "mood": "upay"
+  },
+  {
+   "id": "maha-shivratri-2027-03-07",
+   "name": "Maha Shivratri",
+   "date": "2027-03-07",
+   "tithi": "Chaturdasi",
+   "masa": "Phalguna",
+   "tags": [
+    "mahashivratri",
+    "shiva",
+    "rahasya"
+   ],
+   "mood": "rahasya"
+  },
+  {
+   "id": "amavasya-2027-03-08",
+   "name": "Amavasya (No Moon)",
+   "date": "2027-03-08",
+   "tithi": "Amavasya",
+   "masa": "Phalguna",
+   "tags": [
+    "amavasya",
+    "pitru",
+    "naraka"
+   ],
+   "mood": "bhay"
+  },
+  {
+   "id": "shani-2027-03-13",
+   "name": "Saturday (Shani-vaar)",
+   "date": "2027-03-13",
+   "tithi": "Panchami",
    "masa": "Phalguna",
    "tags": [
     "shani",

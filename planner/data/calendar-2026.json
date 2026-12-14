@@ -1,5 +1,5 @@
 {
- "source": "web search 2026-10-17 (smartpuja, drikpanchang listings); sources disagree by 1-2 days; confirm with a panchang for your city + panchang.mjs computed lunar dates (astronomical, not scraped) merged 2026-12-06",
+ "source": "web search 2026-10-17 (smartpuja, drikpanchang listings); sources disagree by 1-2 days; confirm with a panchang for your city + panchang.mjs computed lunar dates (astronomical, not scraped) merged 2026-12-14",
  "events": [
   {
    "id": "ashtami",
@@ -299,6 +299,26 @@
     "ekadashi",
     "vishnu",
     "vrat"
+   ]
+  },
+  {
+   "id": "maha-shivratri-2027-03-07",
+   "name": "Maha Shivratri",
+   "date": "2027-03-07",
+   "tags": [
+    "mahashivratri",
+    "shiva",
+    "rahasya"
+   ]
+  },
+  {
+   "id": "amavasya-2027-03-08",
+   "name": "Amavasya (No Moon)",
+   "date": "2027-03-08",
+   "tags": [
+    "amavasya",
+    "pitru",
+    "naraka"
    ]
   }
  ],

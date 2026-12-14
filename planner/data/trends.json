@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T08:00:08.488Z",
+ "generated_at": "2026-12-14T14:43:23.974Z",
  "method": "autocomplete = live Google Suggest (free, no key). trendingNow = today's top Google Trends (per-country RSS, free, no key) titles matching this topic's keywords -- expect this to be empty most days, these are evergreen topics not daily-spike news.",
  "topics": [
   {
@@ -11,7 +11,6 @@
    "suggestions": {
     "hi": [
      "गरुड़ पुराण अध्याय 1",
-     "गरुड़ पुराण अध्याय 7",
      "गरुड़ पुराण pdf",
      "गरुड़ पुराण",
      "गरुड़ पुराण कथा",
@@ -19,18 +18,19 @@
      "गरुड़ पुराण अध्याय 2",
      "गरुड़ पुराण अध्याय 1 pdf",
      "गरुड़ पुराण सुनाइए",
-     "गरुड़ पुराण के टोटके"
+     "गरुड़ पुराण के टोटके",
+     "गरुड़ पुराण के 16 अध्याय"
     ],
     "en": [
      "garuda purana",
      "garuda puranam",
      "garuda purana pdf",
-     "garuda purana original book",
      "garuda puranam in english pdf",
+     "garuda purana original book",
      "garuda purana english",
      "garuda puranam telugu",
-     "garuda purana sutak rules",
-     "garuda purana movie",
+     "garuda purana punishments",
+     "garuda purana pdf in hindi",
      "garuda puranam tamil"
     ]
    },
@@ -55,7 +55,7 @@
    "suggestions": {
     "hi": [
      "नरक की कहानी",
-     "नरक चौदस की कहानी",
+     "नरक चतुर्दशी की कहानी",
      "स्वर्ग नरक की कहानी",
      "नरक लोक की कहानी",
      "राजा नरक की कहानी",
@@ -93,22 +93,22 @@
      "नागलोक कहा है",
      "नागलोक नागपुर",
      "नागलोक",
-     "नागलोक का इतिहास",
      "नागलोक की कहानी",
      "नागलोक की मजबूर बहू",
      "नागलोक बुद्ध विहार नागपूर",
+     "नागलोक का इतिहास",
      "नागलोक क्या है"
     ],
     "en": [
      "naglok",
-     "nagaloka",
-     "nagaloka bali",
-     "nagaloka buddhist center",
-     "nagaloka bali cave",
-     "nagaloka cave",
-     "nagalokam",
-     "nagaloka bali indonesia",
      "naglok nagpur",
+     "nagloko in english",
+     "nagloko ka rin naman",
+     "naglok kahan hai",
+     "naglok theme",
+     "naglok kahan per hai",
+     "naglok mandir",
+     "naglok movie",
      "naglok full episode"
     ]
    },
@@ -144,14 +144,14 @@
     "en": [
      "mount kailash mystery",
      "mount kailash mystery bbc",
-     "mount kailash mystery wikipedia",
      "mount kailash mystery in hindi",
-     "mount kailash mystery in telugu",
-     "mount kailash mystery in tamil",
-     "mount kailash mystery lights",
      "mount kailash mystery movie",
+     "mount kailash mystery wikipedia",
      "mount kailash mystery nasa",
-     "mount kailash mystery youtube"
+     "mount kailash mystery in telugu",
+     "mount kailash mystery youtube",
+     "mount kailash mystery in tamil",
+     "mount kailash mystery book"
     ]
    },
    "trending": {
@@ -173,9 +173,9 @@
    ],
    "suggestions": {
     "hi": [
-     "कल्कि अवतार",
      "कल्कि अवतार की तारीख",
      "कल्कि अवतार कब होगा",
+     "कल्कि अवतार",
      "कल्कि अवतार की आयु कितनी होगी",
      "कल्कि अवतार कहा होगा",
      "कल्कि अवतार फोटो",
@@ -188,13 +188,13 @@
      "kalki avatar",
      "kalki avatar of vishnu",
      "kalki avatar is already on earth",
-     "kalki avatar story",
      "kalki avatar and muhammad",
+     "kalki avatar story",
      "kalki avatar images",
-     "kalki avatar of lord vishnu",
      "kalki avatar movie",
      "kalki avatar birth chart",
-     "kalki avatar birth place"
+     "kalki avatar birth place",
+     "kalki avatar wife"
     ]
    },
    "trending": {
@@ -217,8 +217,8 @@
    "suggestions": {
     "hi": [
      "मृत्यु के बाद क्या होता है",
-     "मृत्यु के बाद क्या होता है गरुड़ पुराण",
      "मृत्यु के बाद क्या होता है ओशो",
+     "मृत्यु के बाद क्या होता है गरुड़ पुराण",
      "मृत्यु के बाद क्या होता है गीता",
      "मृत्यु के बाद क्या होता है बताइए",
      "मृत्यु के बाद क्या होता है आत्मा का",
