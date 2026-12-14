@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-13T16:26:15.106Z",
+ "generated": "2026-12-14T17:51:11.624Z",
  "mode": "remote",
- "from": "2026-12-13",
+ "from": "2026-12-14",
  "days": [
-  {
-   "date": "2026-12-13",
-   "cards": [
-    {
-     "id": "w73f5b97b",
-     "slug": "china-houyi-nine-suns",
-     "title": "हो यी ने नौ सूरज क्यों गिरा दिए, और चंद्रमा की देवी कौन बनी?",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-14",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2026-12-27",
+   "cards": [
+    {
+     "id": "w77ea1971",
+     "slug": "africa-obatala-makes-humans",
+     "title": "ओबाटाला ने इंसान बनाते समय पाम की शराब क्यों पी ली?",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-13",
    "2026-12-14",
    "2026-12-15",
    "2026-12-16",
    "2026-12-17",
    "2026-12-18",
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ],
   "ok": false
  }
