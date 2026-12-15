@@ -1,60 +1,8 @@
 {
- "generated": "2026-12-14T17:51:11.624Z",
+ "generated": "2026-12-15T21:58:44.147Z",
  "mode": "remote",
- "from": "2026-12-14",
+ "from": "2026-12-16",
  "days": [
-  {
-   "date": "2026-12-14",
-   "cards": [
-    {
-     "id": "w6e39fe73",
-     "slug": "lakshmana-abandoned-by-rama",
-     "title": "राम ने अपने ही भाई को क्यों छोड़ दिया? लक्ष्मण का अंत",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
-  {
-   "date": "2026-12-15",
-   "cards": [
-    {
-     "id": "wd509b729",
-     "slug": "japan-amaterasu-cave",
-     "title": "अमातेरासु गुफा में क्यों छिप गईं, और दुनिया अँधेरी हो गई?",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-16",
    "cards": [
@@ -366,6 +314,58 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2026-12-28",
+   "cards": [
+    {
+     "id": "w3a9c59c1",
+     "slug": "urmila-fourteen-year-sleep",
+     "title": "उर्मिला की चौदह साल की नींद",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
+  },
+  {
+   "date": "2026-12-29",
+   "cards": [
+    {
+     "id": "wbbd9ef28",
+     "slug": "egypt-isis-name-of-ra",
+     "title": "इसिस ने सूर्य देव का गुप्त नाम कैसे चुराया?",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-14",
-   "2026-12-15",
    "2026-12-16",
    "2026-12-17",
    "2026-12-18",
    "2026-12-19",
-   "2026-12-20"
+   "2026-12-20",
+   "2026-12-21",
+   "2026-12-22"
   ],
   "ok": false
  }
