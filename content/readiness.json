@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-16T13:39:45.486Z",
+ "generated": "2026-12-17T08:43:07.746Z",
  "mode": "remote",
- "from": "2026-12-16",
+ "from": "2026-12-17",
  "days": [
-  {
-   "date": "2026-12-16",
-   "cards": [
-    {
-     "id": "w6aa4e18e",
-     "slug": "harishchandra-cremation-ground",
-     "title": "हरिश्चंद्र: बिके हुए राजा की श्मशान की रात",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-17",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2026-12-30",
+   "cards": [
+    {
+     "id": "wc9a1c9d8",
+     "slug": "ashwatthama-shiva-gate",
+     "title": "अश्वत्थामा की वह रात: द्वार पर खड़ा भयानक पुरुष कौन था?",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-16",
    "2026-12-17",
    "2026-12-18",
    "2026-12-19",
    "2026-12-20",
    "2026-12-21",
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-23"
   ],
   "ok": false
  }
