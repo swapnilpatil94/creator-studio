@@ -1,23 +1,10 @@
 {
  "source": "computed: hindu-panchang (sunrise tithi, New Delhi reference) -- not scraped",
- "generated_at": "2026-12-14T14:41:59.392Z",
- "from": "2026-12-15",
+ "generated_at": "2026-12-19T05:35:05.565Z",
+ "from": "2026-12-20",
  "days": 90,
  "count": 28,
  "events": [
-  {
-   "id": "shani-2026-12-19",
-   "name": "Saturday (Shani-vaar)",
-   "date": "2026-12-19",
-   "tithi": "Dasami",
-   "masa": "Pausa",
-   "tags": [
-    "shani",
-    "hanuman",
-    "saturday"
-   ],
-   "mood": "upay"
-  },
   {
    "id": "ekadashi-2026-12-20",
    "name": "Shukla Ekadashi",
@@ -366,6 +353,19 @@
     "shani",
     "hanuman",
     "saturday"
+   ],
+   "mood": "upay"
+  },
+  {
+   "id": "ekadashi-2027-03-18",
+   "name": "Shukla Ekadashi",
+   "date": "2027-03-18",
+   "tithi": "Ekadasi",
+   "masa": "Chaitra",
+   "tags": [
+    "ekadashi",
+    "vishnu",
+    "vrat"
    ],
    "mood": "upay"
   }
