@@ -1,0 +1,4839 @@
+{
+ "month": "2027-01",
+ "generated": "2026-12-21T07:47:55.078Z",
+ "pillars": {
+  "mythology-india": {
+   "label": "Indian mythology (all traditions, not one god)",
+   "queries": [
+    "दत्तात्रेय कथा",
+    "पूर्णिमा व्रत कथा",
+    "शनि देव कथा",
+    "शनि व्रत कथा",
+    "एकादशी व्रत कथा",
+    "एकादशी की कहानी",
+    "शिवरात्रि कथा",
+    "शिव पूजा कथा",
+    "अमावस्या कथा",
+    "पितृ दोष कथा",
+    "भीष्म पितामह उत्तरायण",
+    "सूर्य कर्ण कथा",
+    "महाभारत कथा",
+    "रामायण कथा",
+    "शिव पुराण कथा",
+    "विष्णु पुराण कथा",
+    "देवी भागवत कथा",
+    "बौद्ध कथा",
+    "सिख इतिहास कथा",
+    "भारतीय पौराणिक कथा",
+    "महाभारत कथा हिंदी",
+    "महाभारत कथा भाग 1"
+   ],
+   "source": {
+    "youtube": "outliers-kathaaya-mythology-india-2027-01-2026-12-21.json",
+    "quotaUnits": 2683,
+    "instagramHandles": 6
+   },
+   "platforms": {
+    "youtube_long": [
+     {
+      "topic": "शनि देव कथा",
+      "pillar": "mythology-india",
+      "n": 3,
+      "medViewsPerDay": 26758,
+      "medViewsPerSub": 5.21,
+      "share100k": 1,
+      "share1M": 0.67,
+      "score": 3.601,
+      "trending": false,
+      "event": {
+       "id": "shani-2026-12-26",
+       "name": "Saturday (Shani-vaar)",
+       "date": "2026-12-26",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-14"
+      },
+      "publishBy": "2026-12-14",
+      "examples": [
+       {
+        "title": "घर में बीमारी, धन की परेशानी या कलह है? सुनें हनुमान शनि रक्षा मंत्र",
+        "url": "https://youtu.be/TbyqyeK3DXM",
+        "views": 5067411,
+        "subs": 90100,
+        "viewsPerSub": 56.2,
+        "channel": "InnerBloom Studio"
+       },
+       {
+        "title": "शनिदेव ने दिखाया चमत्कार जंगलिया के पापों का हुआ अंत  Mahima Shani Dev Ki | Full Episode |",
+        "url": "https://youtu.be/t6OCGyQhfkw",
+        "views": 1302509,
+        "subs": 250000,
+        "viewsPerSub": 5.2,
+        "channel": "Shanidev Mahima"
+       },
+       {
+        "title": "शनि देव कथा | Mahima Shani Dev Ki | Full Episode | Dangal Bhakti | Karma | Devotional | Di",
+        "url": "https://youtu.be/TYXgMsI9T98",
+        "views": 731474,
+        "subs": 821000,
+        "viewsPerSub": 0.9,
+        "channel": "Dangal Bhakti"
+       }
+      ]
+     },
+     {
+      "topic": "सूर्य कर्ण कथा",
+      "pillar": "mythology-india",
+      "n": 6,
+      "medViewsPerDay": 38932,
+      "medViewsPerSub": 5.7,
+      "share100k": 1,
+      "share1M": 0.5,
+      "score": 3.393,
+      "trending": false,
+      "event": {
+       "id": "makar-sankranti",
+       "name": "Makar Sankranti",
+       "date": "2027-01-14",
+       "uncertainDays": 1,
+       "publishBy": "2027-01-02"
+      },
+      "publishBy": "2027-01-02",
+      "examples": [
+       {
+        "title": "महाभारत: जब कर्ण ने हनुमान जी से पूछा रथ पर बैठने का कारण! कर्ण और हनुमान संवाद । fakt bho",
+        "url": "https://youtu.be/dyhFNmKTTJM",
+        "views": 1901188,
+        "subs": 106000,
+        "viewsPerSub": 17.9,
+        "channel": "FaKT BHOLENATH"
+       },
+       {
+        "title": "महाभारत : चीरहरण के बाद द्रोपदी आधी रात को कर्ण से मिलने क्यों गई | महाभारत की गाथा | FaKT",
+        "url": "https://youtu.be/tzBvDrqLGDw",
+        "views": 2707164,
+        "subs": 314000,
+        "viewsPerSub": 8.6,
+        "channel": "FAKT SANATAN"
+       },
+       {
+        "title": "\"मुझे नदी में क्यों बहा दिया\" कर्ण ने कुंती से पूछा! कुंती का जवाब सुन कर्ण रो पड़ा। samvad",
+        "url": "https://youtu.be/W3crV6Ui27A",
+        "views": 159545,
+        "subs": 27300,
+        "viewsPerSub": 5.8,
+        "channel": "FaKT HANUMAN"
+       }
+      ]
+     },
+     {
+      "topic": "एकादशी की कहानी",
+      "pillar": "mythology-india",
+      "n": 10,
+      "medViewsPerDay": 40597,
+      "medViewsPerSub": 0.9,
+      "share100k": 1,
+      "share1M": 0.7,
+      "score": 3.341,
+      "trending": false,
+      "event": {
+       "id": "ekadashi-2027-01-03",
+       "name": "Krishna Ekadashi",
+       "date": "2027-01-03",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-22"
+      },
+      "publishBy": "2026-12-22",
+      "examples": [
+       {
+        "title": "😱 अढ़ैया ने तान दिया धनुष! फिर भगवान श्रीराम के सामने हुआ चमत्कार | एकादशी की कथा",
+        "url": "https://youtu.be/AOJbL1Fpw-M",
+        "views": 3871450,
+        "subs": 9800,
+        "viewsPerSub": 395.1,
+        "channel": "Shikha Stories"
+       },
+       {
+        "title": "भक्त अढ़ैया की पुकार पर स्वयं प्रकट हुए श्री राम और महादेव जी! 🙏 | Moral Stories | 3D Ani",
+        "url": "https://youtu.be/2taoIl3803A",
+        "views": 9687148,
+        "subs": 41500,
+        "viewsPerSub": 233.4,
+        "channel": "Yugyodha Bhakti Stories"
+       },
+       {
+        "title": "Devuthani Ekadashi Vrat katha ~ देवउठनी एकादशी की कहानी ~ पूजा विधि नियम 2026 ~ पूर्ण व्रत",
+        "url": "https://youtu.be/ps6QUVyQdN0",
+        "views": 1443449,
+        "subs": 21200,
+        "viewsPerSub": 68.1,
+        "channel": "FaKT Pauranik Katha"
+       }
+      ]
+     },
+     {
+      "topic": "अमावस्या कथा",
+      "pillar": "mythology-india",
+      "n": 4,
+      "medViewsPerDay": 26788,
+      "medViewsPerSub": 5.4,
+      "share100k": 1,
+      "share1M": 0.5,
+      "score": 3.283,
+      "trending": false,
+      "event": {
+       "id": "amavasya-2027-01-07",
+       "name": "Amavasya (No Moon)",
+       "date": "2027-01-07",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-26"
+      },
+      "publishBy": "2026-12-26",
+      "examples": [
+       {
+        "title": "दिवाली की रात माँ लक्ष्मी ने किसकी परीक्षा ली? | पौराणिक कहानी",
+        "url": "https://youtu.be/EtWL7zp51SU",
+        "views": 840920,
+        "subs": 4960,
+        "viewsPerSub": 169.5,
+        "channel": "Story by Aradhya "
+       },
+       {
+        "title": "दीपालवी कथा। दिवाली की रात माता लक्ष्मी और दरिद्रता की परीक्षा! mata laxmi",
+        "url": "https://youtu.be/6hQ5d1wLKEY",
+        "views": 8736994,
+        "subs": 996000,
+        "viewsPerSub": 8.8,
+        "channel": "⑱ƥѱȓãήȃ$"
+       },
+       {
+        "title": "आखिर क्यों महादेव और माँ पार्वती ने बचाई इस गरीब बहन की सूनी गोद? 😱🔱 | Amavasya Pournima",
+        "url": "https://youtu.be/K_F3XNQCf64",
+        "views": 2030510,
+        "subs": 996000,
+        "viewsPerSub": 2,
+        "channel": "⑱ƥѱȓãήȃ$"
+       }
+      ]
+     },
+     {
+      "topic": "रामायण कथा",
+      "pillar": "mythology-india",
+      "n": 5,
+      "medViewsPerDay": 182484,
+      "medViewsPerSub": 52.09,
+      "share100k": 1,
+      "share1M": 1,
+      "score": 3.276,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "RAMAYANA FULL MOVIE || New Movie 2026",
+        "url": "https://youtu.be/5q82KNQTBg0",
+        "views": 20072174,
+        "subs": 145000,
+        "viewsPerSub": 138.4,
+        "channel": "Ramayan Returns"
+       },
+       {
+        "title": "माता सीता की रक्षा में लक्ष्मण ने बनाई कुटिया के चारों तरफ़ दिव्य रेखा || Shrimad Ramayan",
+        "url": "https://youtu.be/6FfMbECqOJs",
+        "views": 15908612,
+        "subs": 153000,
+        "viewsPerSub": 104,
+        "channel": "Ramayan Yug"
+       },
+       {
+        "title": "लंका दहन की अद्भुत कथा || HANUMAN Ji Lanka Dahan Full movie || Lanka Dahan Ai Movie ",
+        "url": "https://youtu.be/aI6D27H_upc",
+        "views": 5469965,
+        "subs": 105000,
+        "viewsPerSub": 52.1,
+        "channel": "KATHA SAGAR"
+       }
+      ]
+     },
+     {
+      "topic": "शिव पूजा कथा",
+      "pillar": "mythology-india",
+      "n": 12,
+      "medViewsPerDay": 26472,
+      "medViewsPerSub": 1.31,
+      "share100k": 1,
+      "share1M": 0.75,
+      "score": 3.262,
+      "trending": false,
+      "event": {
+       "id": "masik-shivratri-2027-01-06",
+       "name": "Masik Shivratri",
+       "date": "2027-01-06",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-25"
+      },
+      "publishBy": "2026-12-25",
+      "examples": [
+       {
+        "title": "करवा चौथ व्रत कथा 2026  | Karwa Chauth Katha | करवा चौथ की कहानी",
+        "url": "https://youtu.be/J2awtJqsbII",
+        "views": 1506047,
+        "subs": 38100,
+        "viewsPerSub": 39.5,
+        "channel": "OmKiran Bhakti"
+       },
+       {
+        "title": "LIVE🔴 21 दिसम्बर | श्री शिव महापुराण कथा | पंडित प्रदीप मिश्रा जी | गोरखपुर , उत्तरप्रदेश",
+        "url": "https://youtu.be/FBEs1Vy7Erc",
+        "views": 1272363,
+        "subs": 36800,
+        "viewsPerSub": 34.6,
+        "channel": "PRADEEP MISHRA LIVE"
+       },
+       {
+        "title": "🔴 Live | शिव महापुराण कथा | प्रदीप मिश्रा सीहोर वाले | Shiv Mahapuran Katha | Pradeep Mis",
+        "url": "https://youtu.be/4EMOuwB4GyQ",
+        "views": 921687,
+        "subs": 41000,
+        "viewsPerSub": 22.5,
+        "channel": "प्रदीप मिश्रा live"
+       }
+      ]
+     },
+     {
+      "topic": "एकादशी व्रत कथा",
+      "pillar": "mythology-india",
+      "n": 9,
+      "medViewsPerDay": 37097,
+      "medViewsPerSub": 0.59,
+      "share100k": 1,
+      "share1M": 0.56,
+      "score": 3.239,
+      "trending": false,
+      "event": {
+       "id": "ekadashi-2027-01-03",
+       "name": "Krishna Ekadashi",
+       "date": "2027-01-03",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-22"
+      },
+      "publishBy": "2026-12-22",
+      "examples": [
+       {
+        "title": "Devuthani Ekadashi Vrat katha ~ देवउठनी एकादशी की कहानी ~ पूजा विधि नियम 2026 ~ पूर्ण व्रत",
+        "url": "https://youtu.be/ps6QUVyQdN0",
+        "views": 1443449,
+        "subs": 21200,
+        "viewsPerSub": 68.1,
+        "channel": "FaKT Pauranik Katha"
+       },
+       {
+        "title": "इंदिरा एकादशी व्रत कथा | पितरों की मुक्ति के लिए जरूर सुनें  🙏 #इंदिराएकादशी #व्रतकथा #bh",
+        "url": "https://youtu.be/Dj6PE9pFAKo",
+        "views": 478002,
+        "subs": 16700,
+        "viewsPerSub": 28.6,
+        "channel": "har sam katha "
+       },
+       {
+        "title": "देवउठनी एकादशी की पावन कथा | Devuthani Ekadashi Katha | भगवान विष्णु के जागने की कथा",
+        "url": "https://youtu.be/_LGXoku9q18",
+        "views": 561748,
+        "subs": 54800,
+        "viewsPerSub": 10.3,
+        "channel": "katha darpan "
+       }
+      ]
+     },
+     {
+      "topic": "पितृ दोष कथा",
+      "pillar": "mythology-india",
+      "n": 4,
+      "medViewsPerDay": 12414,
+      "medViewsPerSub": 13.41,
+      "share100k": 1,
+      "share1M": 0.5,
+      "score": 3.157,
+      "trending": false,
+      "event": {
+       "id": "amavasya-2027-01-07",
+       "name": "Amavasya (No Moon)",
+       "date": "2027-01-07",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-26"
+      },
+      "publishBy": "2026-12-26",
+      "examples": [
+       {
+        "title": "पितृपक्ष समाप्त होने से पहले जरूर सुनें यह कथा | भगवान विष्णु ने गरुड़ जी को बताया पितृधर्",
+        "url": "https://youtu.be/n1p-YB0mBlg",
+        "views": 979545,
+        "subs": 7610,
+        "viewsPerSub": 128.7,
+        "channel": "मोक्ष ज्योति "
+       },
+       {
+        "title": "भगवान श्रीहरि विष्णु ने गरुड़ को सुनाई पितृपक्ष की संपूर्ण कथा| Pitru Paksha Vrat Katha | ",
+        "url": "https://youtu.be/LB2kAj41XcQ",
+        "views": 1024424,
+        "subs": 44900,
+        "viewsPerSub": 22.8,
+        "channel": "Fakt Katha"
+       },
+       {
+        "title": "पितृ पक्ष की कथा 2026 | Pitru Paksha Katha 2026 | पितरों के तर्पण के लिए जरूर सुनें | श्रा",
+        "url": "https://youtu.be/wfNt0UkjcuI",
+        "views": 1263779,
+        "subs": 315000,
+        "viewsPerSub": 4,
+        "channel": "Aadi Purans "
+       }
+      ]
+     },
+     {
+      "topic": "शिवरात्रि कथा",
+      "pillar": "mythology-india",
+      "n": 13,
+      "medViewsPerDay": 39494,
+      "medViewsPerSub": 0.12,
+      "share100k": 1,
+      "share1M": 0.31,
+      "score": 3.121,
+      "trending": false,
+      "event": {
+       "id": "masik-shivratri-2027-01-06",
+       "name": "Masik Shivratri",
+       "date": "2027-01-06",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-25"
+      },
+      "publishBy": "2026-12-25",
+      "examples": [
+       {
+        "title": "🔴 Live | शिव महापुराण कथा | प्रदीप मिश्रा सीहोर वाले | Shiv Mahapuran Katha | Pradeep Mis",
+        "url": "https://youtu.be/4EMOuwB4GyQ",
+        "views": 921687,
+        "subs": 41000,
+        "viewsPerSub": 22.5,
+        "channel": "प्रदीप मिश्रा live"
+       },
+       {
+        "title": "🔴 Live | शिव महापुराण कथा | प्रदीप मिश्रा सीहोर वाले | Shiv Mahapuran Katha | Pradeep Mis",
+        "url": "https://youtu.be/LNGna_XNjPg",
+        "views": 796463,
+        "subs": 35700,
+        "viewsPerSub": 22.3,
+        "channel": "PRADEEP MISHRA LIVE "
+       },
+       {
+        "title": "Day-01 | श्री शिव महापुराण कथा | पूज्य पंडित प्रदीप जी मिश्रा | बड़वानी, मध्य प्रदेश #shivp",
+        "url": "https://youtu.be/ezBXjWanI1c",
+        "views": 1257706,
+        "subs": 9080000,
+        "viewsPerSub": 0.1,
+        "channel": "Pandit Pradeep Ji Mishra Sehore Wale"
+       }
+      ]
+     },
+     {
+      "topic": "महाभारत कथा",
+      "pillar": "mythology-india",
+      "n": 4,
+      "medViewsPerDay": 72999,
+      "medViewsPerSub": 62.69,
+      "share100k": 1,
+      "share1M": 1,
+      "score": 3.092,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "जब श्रीकृष्ण के सामने वैष्णवास्त्र भी बन गया पुष्पमाला! 😱 | महाभारत का अद्भुत रहस्य",
+        "url": "https://youtu.be/DI9R5ElP5lI",
+        "views": 4740546,
+        "subs": 53500,
+        "viewsPerSub": 88.6,
+        "channel": "SANATAN STORIESS"
+       },
+       {
+        "title": "महाभारत। दिन में बहन रात को नारी। सुबह लगे सबकी महतारी । वह कौन सी स्त्री है । Fakt Mahade",
+        "url": "https://youtu.be/LKIyiQXAygA",
+        "views": 4421326,
+        "subs": 50500,
+        "viewsPerSub": 87.5,
+        "channel": "FaKT MAHADEV"
+       },
+       {
+        "title": "कर्ण की चिता को पूरी धरती पर 1 इंच जगह क्यों नहीं मिली? | श्रीकृष्ण की हथेली का रहस्य | मह",
+        "url": "https://youtu.be/5hs5Kd5CwfQ",
+        "views": 4878562,
+        "subs": 129000,
+        "viewsPerSub": 37.8,
+        "channel": "Sanatan Katha"
+       }
+      ]
+     }
+    ],
+    "youtube_short": [
+     {
+      "topic": "शनि देव कथा",
+      "pillar": "mythology-india",
+      "n": 7,
+      "medViewsPerDay": 72058,
+      "medViewsPerSub": 56.29,
+      "share100k": 1,
+      "share1M": 1,
+      "score": 4.313,
+      "trending": false,
+      "event": {
+       "id": "shani-2026-12-26",
+       "name": "Saturday (Shani-vaar)",
+       "date": "2026-12-26",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-21"
+      },
+      "publishBy": "2026-12-21",
+      "examples": [
+       {
+        "title": "जब शनिदेव को बैठना पड़ा बाल हनुमान की पूँछ पर!😱 हैरान कर देने वाली कथा #shorts",
+        "url": "https://youtu.be/QTHkb9KgIXo",
+        "views": 9824015,
+        "subs": 41900,
+        "viewsPerSub": 234.5,
+        "channel": "Atharv Animations - chalo chalo maja Kare "
+       },
+       {
+        "title": "Rishi ke tap se bhasm hone lage shanidev #shorts",
+        "url": "https://youtu.be/6DoQFFIC_qE",
+        "views": 1856292,
+        "subs": 25500,
+        "viewsPerSub": 72.8,
+        "channel": "Epic Tales India"
+       },
+       {
+        "title": "Shani Dev Ki Drishti | Episode 02 |  Mahaveer Hanuman Ki Taakat |  Lanka Dahan | Shani Dev",
+        "url": "https://youtu.be/I9e724N-8H0",
+        "views": 3414206,
+        "subs": 49000,
+        "viewsPerSub": 69.7,
+        "channel": "InstaBhakti TV"
+       }
+      ]
+     },
+     {
+      "topic": "दत्तात्रेय कथा",
+      "pillar": "mythology-india",
+      "n": 4,
+      "medViewsPerDay": 32399,
+      "medViewsPerSub": 63.69,
+      "share100k": 1,
+      "share1M": 0,
+      "score": 3.664,
+      "trending": false,
+      "event": {
+       "id": "dattatreya",
+       "name": "Dattatreya Jayanti",
+       "date": "2026-12-23",
+       "uncertainDays": 1,
+       "publishBy": "2026-12-18"
+      },
+      "publishBy": "2026-12-18",
+      "examples": [
+       {
+        "title": "काशी में गंगा उल्टी क्यों बहती हैं? 😮 | भगवान दत्तात्रेय की कथा #Shorts",
+        "url": "https://youtu.be/Wfz0LQPEd_I",
+        "views": 448532,
+        "subs": 4130,
+        "viewsPerSub": 108.6,
+        "channel": "OMGUNJ.1998"
+       },
+       {
+        "title": "दत्तगुरू रात्री विश्रांतीसाठी माहूरलाच का येतात? | माहूरगडाचे रहस्य!",
+        "url": "https://youtu.be/3N_dU61e9PY",
+        "views": 789534,
+        "subs": 7800,
+        "viewsPerSub": 101.2,
+        "channel": "कथा आणि प्रथा"
+       },
+       {
+        "title": "आंध्रप्रदेशातील पिठापूर आणि महाराष्ट्राचा 'हा' अद्भुत दत्त संबंध! | Sripad vallabha #incre",
+        "url": "https://youtu.be/uMOzqick6Lo",
+        "views": 337290,
+        "subs": 12900,
+        "viewsPerSub": 26.1,
+        "channel": "Save Maharashtra "
+       }
+      ]
+     },
+     {
+      "topic": "रामायण कथा",
+      "pillar": "mythology-india",
+      "n": 10,
+      "medViewsPerDay": 301187,
+      "medViewsPerSub": 160.88,
+      "share100k": 1,
+      "share1M": 1,
+      "score": 3.481,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Ramayana: Jai Jai Ram (Song) | Namit M, Nitesh T | Ranbir, Yash | AR Rahman, Shreya, Ariji",
+        "url": "https://youtu.be/qydtcMKGVRA",
+        "views": 10601299,
+        "subs": 13000,
+        "viewsPerSub": 815.5,
+        "channel": "VATS STUDIOS"
+       },
+       {
+        "title": "हनुमान जी का पुत्र कौन था? 😱 मकरध्वज की रहस्यमयी जन्म कथा | Hanuman Makardhwaj Story",
+        "url": "https://youtu.be/FwWSnf-RtxQ",
+        "views": 8751762,
+        "subs": 23000,
+        "viewsPerSub": 380.5,
+        "channel": "YamlokKing"
+       },
+       {
+        "title": "Sita Haran: What Does Valmiki Actually Say? #SitaHaran #ValmikiRamayana #Ramayana #Ravana ",
+        "url": "https://youtu.be/riwIuXO6gYw",
+        "views": 7224627,
+        "subs": 27800,
+        "viewsPerSub": 259.9,
+        "channel": "Think Again"
+       }
+      ]
+     },
+     {
+      "topic": "शिव पुराण कथा",
+      "pillar": "mythology-india",
+      "n": 8,
+      "medViewsPerDay": 95964,
+      "medViewsPerSub": 135.36,
+      "share100k": 1,
+      "share1M": 1,
+      "score": 3.218,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "मृत्यु के बाद आत्मा के साथ क्या होता है? गरुड़ पुराण का रहस्यमयी वर्णन 😱 | Garuda Purana",
+        "url": "https://youtu.be/_Rba-ITDUbo",
+        "views": 5602284,
+        "subs": 14500,
+        "viewsPerSub": 386.4,
+        "channel": "Sanatan love"
+       },
+       {
+        "title": "महादेव ने केवल 5 वर्ष की आयु दी 😱 फिर कैसे दीर्घायु हुए मार्कंडेय ऋषि? | Indresh Ji Mahar",
+        "url": "https://youtu.be/H4BnmAE8-jw",
+        "views": 1915546,
+        "subs": 7980,
+        "viewsPerSub": 240,
+        "channel": "Divine Bhakti vibes"
+       },
+       {
+        "title": "शिव मंदिर के बाहर हमेशा 'नंदी' क्यों बैठे होते हैं? 🐂। नंदी के कान में मन्नत मांगने का रह",
+        "url": "https://youtu.be/dXu-OJt88AY",
+        "views": 3312841,
+        "subs": 19100,
+        "viewsPerSub": 173.4,
+        "channel": "युगांतर स्टूडियोज़"
+       }
+      ]
+     },
+     {
+      "topic": "महाभारत कथा",
+      "pillar": "mythology-india",
+      "n": 11,
+      "medViewsPerDay": 76589,
+      "medViewsPerSub": 106.81,
+      "share100k": 1,
+      "share1M": 1,
+      "score": 3.149,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "कर्ण की चिता को धरती पर जगह क्यों नहीं मिली? | महाभारत",
+        "url": "https://youtu.be/u6ccN_tQH0I",
+        "views": 8261994,
+        "subs": 19100,
+        "viewsPerSub": 432.6,
+        "channel": "YugDarshanKathayein"
+       },
+       {
+        "title": "महाभारत के 3 ऐसे सबूत जो आज भी धरती पर मौजूद हैं 😱 !",
+        "url": "https://youtu.be/n-1nhX17SFQ",
+        "views": 3359454,
+        "subs": 9720,
+        "viewsPerSub": 345.6,
+        "channel": "Hindu gyans"
+       },
+       {
+        "title": "भीष्म की प्रतिज्ञा ने विवश कर दिया श्री कृष्ण को #indreshjimaharaj #shorts",
+        "url": "https://youtu.be/l6wWtBu_B1k",
+        "views": 3771409,
+        "subs": 19800,
+        "viewsPerSub": 190.5,
+        "channel": "STORY BELL"
+       }
+      ]
+     },
+     {
+      "topic": "एकादशी व्रत कथा",
+      "pillar": "mythology-india",
+      "n": 3,
+      "medViewsPerDay": 33664,
+      "medViewsPerSub": 21.23,
+      "share100k": 1,
+      "share1M": 0.33,
+      "score": 3.028,
+      "trending": false,
+      "event": {
+       "id": "ekadashi-2027-01-03",
+       "name": "Krishna Ekadashi",
+       "date": "2027-01-03",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-29"
+      },
+      "publishBy": "2026-12-29",
+      "examples": [
+       {
+        "title": "एकादशी पर चावल क्यों नहीं?",
+        "url": "https://youtu.be/2nq2GWj1IRs",
+        "views": 944413,
+        "subs": 2270,
+        "viewsPerSub": 416,
+        "channel": "YASHITH BHAVAH - यशिथ भवः"
+       },
+       {
+        "title": "4दिसंबर उत्पन्ना एकादशी!जानिए देवी एकादशी की अद्भुत कथा,दिव्य मंत्र,व्रत की  पूजा विधिऔर4 ",
+        "url": "https://youtu.be/3BhYgv4mONE",
+        "views": 713226,
+        "subs": 33600,
+        "viewsPerSub": 21.2,
+        "channel": "Noor Darshan"
+       },
+       {
+        "title": "20 या 21 नवम्बर देवउठनी एकादशी का व्रत किस दिन रखें Acharya Shri Kaushik Ji Maharaj",
+        "url": "https://youtu.be/JiLLROtgSI0",
+        "views": 1436878,
+        "subs": 2250000,
+        "viewsPerSub": 0.6,
+        "channel": "Acharya Shri Kaushik Ji Maharaj"
+       }
+      ]
+     },
+     {
+      "topic": "महाभारत कथा हिंदी",
+      "pillar": "mythology-india",
+      "n": 5,
+      "medViewsPerDay": 41321,
+      "medViewsPerSub": 106.81,
+      "share100k": 1,
+      "share1M": 1,
+      "score": 3.015,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "रामायण Episode 237 | लक्ष्मण जी ने की सीता माता की रक्षा 🙏 | शूर्पणखा का क्रोध | Panchava",
+        "url": "https://youtu.be/D7Bs8JOQ5Lc",
+        "views": 1771997,
+        "subs": 2360,
+        "viewsPerSub": 750.9,
+        "channel": "Ramayan Anant Katha"
+       },
+       {
+        "title": "श्रीकृष्ण रथ से उतरे और अर्जुन का रथ जल गया! 😱 क्यों? | Mahabharat Katha #shorts",
+        "url": "https://youtu.be/QMvW207a3pA",
+        "views": 11688679,
+        "subs": 106000,
+        "viewsPerSub": 110.3,
+        "channel": "deva.toontales"
+       },
+       {
+        "title": "भीष्म पितामह को बाणों की सैया क्यों मिली? 😱 | कर्म का रहस्य #facts",
+        "url": "https://youtu.be/WNoHLJvjPtQ",
+        "views": 10264337,
+        "subs": 96100,
+        "viewsPerSub": 106.8,
+        "channel": "Panditflix "
+       }
+      ]
+     },
+     {
+      "topic": "शनि व्रत कथा",
+      "pillar": "mythology-india",
+      "n": 5,
+      "medViewsPerDay": 5631,
+      "medViewsPerSub": 22.79,
+      "share100k": 1,
+      "share1M": 0,
+      "score": 3.011,
+      "trending": false,
+      "event": {
+       "id": "shani-2026-12-26",
+       "name": "Saturday (Shani-vaar)",
+       "date": "2026-12-26",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-21"
+      },
+      "publishBy": "2026-12-21",
+      "examples": [
+       {
+        "title": "करवा चौथ पर ज़रूर सुनें-श्री गणेश जी की कहानी | अंधी बुढ़िया की कथा|Ganesh Ji Ki Kahani#ka",
+        "url": "https://youtu.be/iqFVdheS7IQ",
+        "views": 142473,
+        "subs": 531,
+        "viewsPerSub": 268.3,
+        "channel": "Khutput TV"
+       },
+       {
+        "title": "मार्गशीर्ष (अगहन) मास उत्पन्ना एकादशी व्रत कथा | Utpanna Ekadashi Vrat Katha 2026",
+        "url": "https://youtu.be/tpcC-Xe8qNI",
+        "views": 572091,
+        "subs": 8400,
+        "viewsPerSub": 68.1,
+        "channel": " Amrit Dharmik Kathayen अमृत धार्मिक कथाएँ"
+       },
+       {
+        "title": "Devuthni Ekadashi~ देवउठनी एकादशी व्रत कथा~ Dev Uthani Ekadashi Ki Katha~ Ekadashi Vrat Ka",
+        "url": "https://youtu.be/4oECSt3Tk90",
+        "views": 172737,
+        "subs": 7580,
+        "viewsPerSub": 22.8,
+        "channel": "The Indian Taste and Culture "
+       }
+      ]
+     },
+     {
+      "topic": "विष्णु पुराण कथा",
+      "pillar": "mythology-india",
+      "n": 3,
+      "medViewsPerDay": 17101,
+      "medViewsPerSub": 147.34,
+      "share100k": 1,
+      "share1M": 1,
+      "score": 2.851,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "मृत्यु के बाद आत्मा के साथ क्या होता है? गरुड़ पुराण का रहस्यमयी वर्णन 😱 | Garuda Purana",
+        "url": "https://youtu.be/_Rba-ITDUbo",
+        "views": 5602284,
+        "subs": 14500,
+        "viewsPerSub": 386.4,
+        "channel": "Sanatan love"
+       },
+       {
+        "title": "कथा मत्स्य अवतार की #मत्स्य_पुराण_कथा #विष्णुपुराण #भागवतकथा",
+        "url": "https://youtu.be/src2EpwUQDw",
+        "views": 1127156,
+        "subs": 7650,
+        "viewsPerSub": 147.3,
+        "channel": "धर्म ज्ञान भक्ति "
+       },
+       {
+        "title": "भृगु ऋषि ने भगवान विष्णु को लात क्यों मारी थी? 😱 माता लक्ष्मी का श्राप | Vishnu Bhrigu Ka",
+        "url": "https://youtu.be/29lTPSLnN1A",
+        "views": 1730992,
+        "subs": 83200,
+        "viewsPerSub": 20.8,
+        "channel": "Divya Drishti Katha\n\n"
+       }
+      ]
+     },
+     {
+      "topic": "महाभारत कथा भाग 1",
+      "pillar": "mythology-india",
+      "n": 4,
+      "medViewsPerDay": 21895,
+      "medViewsPerSub": 114.92,
+      "share100k": 1,
+      "share1M": 0.75,
+      "score": 2.808,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "रामायण Episode 237 | लक्ष्मण जी ने की सीता माता की रक्षा 🙏 | शूर्पणखा का क्रोध | Panchava",
+        "url": "https://youtu.be/D7Bs8JOQ5Lc",
+        "views": 1771997,
+        "subs": 2360,
+        "viewsPerSub": 750.9,
+        "channel": "Ramayan Anant Katha"
+       },
+       {
+        "title": "शूर्पणखा का घमंड टूटा | रामायण | सीता माता की रक्षा 🚩",
+        "url": "https://youtu.be/NDBQVHlbgtI",
+        "views": 2796955,
+        "subs": 16300,
+        "viewsPerSub": 171.6,
+        "channel": "Bhagwan Tales"
+       },
+       {
+        "title": "1 minute me Mahabharat khatam kar deta ye yoddha! 🔥 #khatushyam",
+        "url": "https://youtu.be/s5Yw3yWJuvE",
+        "views": 972679,
+        "subs": 16700,
+        "viewsPerSub": 58.2,
+        "channel": "DarkmoorMystery"
+       }
+      ]
+     }
+    ],
+    "instagram": [
+     {
+      "topic": "सूर्य कर्ण कथा",
+      "pillar": "mythology-india",
+      "matchingPosts": 3,
+      "outlierPosts": 3,
+      "score": 1.271,
+      "event": {
+       "id": "makar-sankranti",
+       "name": "Makar Sankranti",
+       "date": "2027-01-14",
+       "uncertainDays": 1,
+       "publishBy": "2027-01-10"
+      },
+      "publishBy": "2027-01-10",
+      "examples": [
+       {
+        "handle": "hindustoriesofficial",
+        "caption": "जब कुंभकर्ण जागा… 1000 सैनिक डर से कांपे 😨",
+        "likes": 69,
+        "ratio": 12,
+        "url": "https://www.instagram.com/reel/DYbW4pFRyuq/"
+       },
+       {
+        "handle": "hindu_gods_official",
+        "caption": "#repost cycle.in_ II🌺 गणपती बाप्पा मोरया 🌺॥ वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा🙏 #ganesha #lordganesha #ganesh #cute",
+        "likes": 888,
+        "ratio": 5.03,
+        "url": "https://www.instagram.com/reel/CY-hT9yqWlE/"
+       }
+      ]
+     },
+     {
+      "topic": "शनि देव कथा",
+      "pillar": "mythology-india",
+      "matchingPosts": 4,
+      "outlierPosts": 2,
+      "score": 1.008,
+      "event": {
+       "id": "shani-2026-12-26",
+       "name": "Saturday (Shani-vaar)",
+       "date": "2026-12-26",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-22"
+      },
+      "publishBy": "2026-12-22",
+      "examples": [
+       {
+        "handle": "hindu_gods_official",
+        "caption": "#repost cycle.in_ II🌺 गणपती बाप्पा मोरया 🌺॥ वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा🙏 #ganesha #lordganesha #ganesh #cute",
+        "likes": 888,
+        "ratio": 5.03,
+        "url": "https://www.instagram.com/reel/CY-hT9yqWlE/"
+       },
+       {
+        "handle": "hindu_gods_official",
+        "caption": "ॐ त्रयंबकम् यजामहे सुगंधिम् पुष्टिवर्धनम् उर्वारुकमिव बंधनान् मृतयोर्मोक्षीय मामृतात् जय महाँकाल ॐ हर हर महादेव ॐ नमः शिवाय जय_श्री_महाकाल जय श्री महाकाल | जय भ",
+        "likes": 334,
+        "ratio": 1.93,
+        "url": "https://www.instagram.com/reel/CV7J3pojZKm/"
+       }
+      ]
+     },
+     {
+      "topic": "शिव पूजा कथा",
+      "pillar": "mythology-india",
+      "matchingPosts": 7,
+      "outlierPosts": 4,
+      "score": 0.903,
+      "event": {
+       "id": "masik-shivratri-2027-01-06",
+       "name": "Masik Shivratri",
+       "date": "2027-01-06",
+       "uncertainDays": 0,
+       "publishBy": "2027-01-02"
+      },
+      "publishBy": "2027-01-02",
+      "examples": [
+       {
+        "handle": "hindu_gods_official",
+        "caption": "Murudeshwar Temple🙏 A beautiful post by the_petite_rover Located in Karnataka, this magnificent shrine is dedicated to Lord Shiva. This temple boasts of the se",
+        "likes": 631,
+        "ratio": 3.64,
+        "url": "https://www.instagram.com/reel/COQoHBgBeMe/"
+       },
+       {
+        "handle": "hindu_gods_official",
+        "caption": "Follow hindu_gods_official #shivshakti_bhakt #ganpati #maharashtra #ganpatibappa_morya #ganpatibappamorya_ #god #sambhajinagar #shiva #aurangabad #pune #mumbai ",
+        "likes": 539,
+        "ratio": 3.09,
+        "url": "https://www.instagram.com/p/COX0j5hBoan/"
+       }
+      ]
+     },
+     {
+      "topic": "शिव पुराण कथा",
+      "pillar": "mythology-india",
+      "matchingPosts": 6,
+      "outlierPosts": 4,
+      "score": 0.903,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "handle": "hindu_gods_official",
+        "caption": "Murudeshwar Temple🙏 A beautiful post by the_petite_rover Located in Karnataka, this magnificent shrine is dedicated to Lord Shiva. This temple boasts of the se",
+        "likes": 631,
+        "ratio": 3.64,
+        "url": "https://www.instagram.com/reel/COQoHBgBeMe/"
+       },
+       {
+        "handle": "hindu_gods_official",
+        "caption": "Follow hindu_gods_official #shivshakti_bhakt #ganpati #maharashtra #ganpatibappa_morya #ganpatibappamorya_ #god #sambhajinagar #shiva #aurangabad #pune #mumbai ",
+        "likes": 539,
+        "ratio": 3.09,
+        "url": "https://www.instagram.com/p/COX0j5hBoan/"
+       }
+      ]
+     },
+     {
+      "topic": "विष्णु पुराण कथा",
+      "pillar": "mythology-india",
+      "matchingPosts": 2,
+      "outlierPosts": 1,
+      "score": 0.45,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "handle": "amarchitrakatha",
+        "caption": "Finding each other in every era 💫 #AmarChitraKatha #Reunion #Love [Amar Chitra Katha, Vishnu, Lakshmi, Love, Connection, Reunion, Couple Goals]",
+        "likes": 1023,
+        "ratio": 2.65,
+        "url": "https://www.instagram.com/reel/DgEmua0hMe8/"
+       },
+       {
+        "handle": "amarchitrakatha",
+        "caption": "Unveiling a brand new chapter for us with the Dashavatar Box Set. A detailed, illustrated story of the ten avatars of Vishnu, with a celebration of artistry and",
+        "likes": 474,
+        "ratio": 1.17,
+        "url": "https://www.instagram.com/reel/DhCjdMyBATh/"
+       }
+      ]
+     },
+     {
+      "topic": "पूर्णिमा व्रत कथा",
+      "pillar": "mythology-india",
+      "matchingPosts": 2,
+      "outlierPosts": 1,
+      "score": 0.367,
+      "event": {
+       "id": "purnima-2026-12-23",
+       "name": "Purnima (Full Moon)",
+       "date": "2026-12-23",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-19"
+      },
+      "publishBy": "2026-12-19",
+      "examples": [
+       {
+        "handle": "hindustoriesofficial",
+        "caption": "निर्जला एकादशी (Nirjala Ekadashi) Vrat Date: 25 June 2026 (Thursday) निर्जला एकादशी का व्रत 25 जून 2026, गुरुवार को रखा जाएगा। इसे 'भीमसेनी एकादशी' भी कहा जाता ",
+        "likes": 11,
+        "ratio": 1.83,
+        "url": "https://www.instagram.com/p/DZ6gk1SjSDD/"
+       },
+       {
+        "handle": "hindustoriesofficial",
+        "caption": "ज्येष्ठ पूर्णिमा / वट पूर्णिमा व्रत (Vat Purnima Vrat) Vrat Date: 29 June 2026 (Monday)",
+        "likes": 4,
+        "ratio": 0.67,
+        "url": "https://www.instagram.com/p/DaEzx-7D14L/"
+       }
+      ]
+     },
+     {
+      "topic": "शनि व्रत कथा",
+      "pillar": "mythology-india",
+      "matchingPosts": 2,
+      "outlierPosts": 1,
+      "score": 0.341,
+      "event": {
+       "id": "shani-2026-12-26",
+       "name": "Saturday (Shani-vaar)",
+       "date": "2026-12-26",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-22"
+      },
+      "publishBy": "2026-12-22",
+      "examples": [
+       {
+        "handle": "hindustoriesofficial",
+        "caption": "निर्जला एकादशी (Nirjala Ekadashi) Vrat Date: 25 June 2026 (Thursday) निर्जला एकादशी का व्रत 25 जून 2026, गुरुवार को रखा जाएगा। इसे 'भीमसेनी एकादशी' भी कहा जाता ",
+        "likes": 11,
+        "ratio": 1.83,
+        "url": "https://www.instagram.com/p/DZ6gk1SjSDD/"
+       },
+       {
+        "handle": "hindustoriesofficial",
+        "caption": "ज्येष्ठ पूर्णिमा / वट पूर्णिमा व्रत (Vat Purnima Vrat) Vrat Date: 29 June 2026 (Monday)",
+        "likes": 4,
+        "ratio": 0.67,
+        "url": "https://www.instagram.com/p/DaEzx-7D14L/"
+       }
+      ]
+     },
+     {
+      "topic": "एकादशी व्रत कथा",
+      "pillar": "mythology-india",
+      "matchingPosts": 3,
+      "outlierPosts": 1,
+      "score": 0.262,
+      "event": {
+       "id": "ekadashi-2027-01-03",
+       "name": "Krishna Ekadashi",
+       "date": "2027-01-03",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-30"
+      },
+      "publishBy": "2026-12-30",
+      "examples": [
+       {
+        "handle": "hindustoriesofficial",
+        "caption": "निर्जला एकादशी (Nirjala Ekadashi) Vrat Date: 25 June 2026 (Thursday) निर्जला एकादशी का व्रत 25 जून 2026, गुरुवार को रखा जाएगा। इसे 'भीमसेनी एकादशी' भी कहा जाता ",
+        "likes": 11,
+        "ratio": 1.83,
+        "url": "https://www.instagram.com/p/DZ6gk1SjSDD/"
+       },
+       {
+        "handle": "hindustoriesofficial",
+        "caption": "ज्येष्ठ पूर्णिमा / वट पूर्णिमा व्रत (Vat Purnima Vrat) Vrat Date: 29 June 2026 (Monday)",
+        "likes": 4,
+        "ratio": 0.67,
+        "url": "https://www.instagram.com/p/DaEzx-7D14L/"
+       }
+      ]
+     },
+     {
+      "topic": "एकादशी की कहानी",
+      "pillar": "mythology-india",
+      "matchingPosts": 2,
+      "outlierPosts": 1,
+      "score": 0.262,
+      "event": {
+       "id": "ekadashi-2027-01-03",
+       "name": "Krishna Ekadashi",
+       "date": "2027-01-03",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-30"
+      },
+      "publishBy": "2026-12-30",
+      "examples": [
+       {
+        "handle": "hindustoriesofficial",
+        "caption": "निर्जला एकादशी (Nirjala Ekadashi) Vrat Date: 25 June 2026 (Thursday) निर्जला एकादशी का व्रत 25 जून 2026, गुरुवार को रखा जाएगा। इसे 'भीमसेनी एकादशी' भी कहा जाता ",
+        "likes": 11,
+        "ratio": 1.83,
+        "url": "https://www.instagram.com/p/DZ6gk1SjSDD/"
+       },
+       {
+        "handle": "hindustoriesofficial",
+        "caption": "निर्जला एकादशी 2026 तिथि और शुभ मुहूर्तएकादशी तिथि का प्रारंभ: 24 जून 2026 को शाम 06:12 बजे सेएकादशी तिथि की समाप्ति: 25 जून 2026 को रात 08:09 बजे तकउदया तिथि क",
+        "likes": 1,
+        "ratio": 0.17,
+        "url": "https://www.instagram.com/p/DZ9FYkviI90/"
+       }
+      ]
+     }
+    ],
+    "facebook": [
+     {
+      "topic": "शनि देव कथा",
+      "pillar": "mythology-india",
+      "score": 1.342,
+      "basis": "proxy: YouTube long 1.00, Shorts 1.00, Instagram 0.79",
+      "event": {
+       "id": "shani-2026-12-26",
+       "name": "Saturday (Shani-vaar)",
+       "date": "2026-12-26",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-21"
+      },
+      "publishBy": "2026-12-21",
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "शनि व्रत कथा",
+      "pillar": "mythology-india",
+      "score": 0.909,
+      "basis": "proxy: YouTube long 0.71, Shorts 0.70, Instagram 0.27",
+      "event": {
+       "id": "shani-2026-12-26",
+       "name": "Saturday (Shani-vaar)",
+       "date": "2026-12-26",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-21"
+      },
+      "publishBy": "2026-12-21",
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "सूर्य कर्ण कथा",
+      "pillar": "mythology-india",
+      "score": 0.879,
+      "basis": "proxy: YouTube long 0.94, Shorts 0.40, Instagram 1.00",
+      "event": {
+       "id": "makar-sankranti",
+       "name": "Makar Sankranti",
+       "date": "2027-01-14",
+       "uncertainDays": 1,
+       "publishBy": "2027-01-09"
+      },
+      "publishBy": "2027-01-09",
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "पूर्णिमा व्रत कथा",
+      "pillar": "mythology-india",
+      "score": 0.875,
+      "basis": "proxy: YouTube long 0.85, Shorts 0.00, Instagram 0.29",
+      "event": {
+       "id": "purnima-2026-12-23",
+       "name": "Purnima (Full Moon)",
+       "date": "2026-12-23",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-18"
+      },
+      "publishBy": "2026-12-18",
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "एकादशी व्रत कथा",
+      "pillar": "mythology-india",
+      "score": 0.852,
+      "basis": "proxy: YouTube long 0.90, Shorts 0.70, Instagram 0.21",
+      "event": {
+       "id": "ekadashi-2027-01-03",
+       "name": "Krishna Ekadashi",
+       "date": "2027-01-03",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-29"
+      },
+      "publishBy": "2026-12-29",
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "एकादशी की कहानी",
+      "pillar": "mythology-india",
+      "score": 0.749,
+      "basis": "proxy: YouTube long 0.93, Shorts 0.00, Instagram 0.21",
+      "event": {
+       "id": "ekadashi-2027-01-03",
+       "name": "Krishna Ekadashi",
+       "date": "2027-01-03",
+       "uncertainDays": 0,
+       "publishBy": "2026-12-29"
+      },
+      "publishBy": "2026-12-29",
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "शिव पूजा कथा",
+      "pillar": "mythology-india",
+      "score": 0.74,
+      "basis": "proxy: YouTube long 0.91, Shorts 0.00, Instagram 0.71",
+      "event": {
+       "id": "masik-shivratri-2027-01-06",
+       "name": "Masik Shivratri",
+       "date": "2027-01-06",
+       "uncertainDays": 0,
+       "publishBy": "2027-01-01"
+      },
+      "publishBy": "2027-01-01",
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "शिव पुराण कथा",
+      "pillar": "mythology-india",
+      "score": 0.727,
+      "basis": "proxy: YouTube long 0.68, Shorts 0.75, Instagram 0.71",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "reel + carousel"
+     },
+     {
+      "topic": "रामायण कथा",
+      "pillar": "mythology-india",
+      "score": 0.721,
+      "basis": "proxy: YouTube long 0.91, Shorts 0.81, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "विष्णु पुराण कथा",
+      "pillar": "mythology-india",
+      "score": 0.708,
+      "basis": "proxy: YouTube long 0.80, Shorts 0.66, Instagram 0.35",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     }
+    ]
+   },
+   "festival_plan": [
+    {
+     "event": "Dattatreya Jayanti",
+     "date": "2026-12-23",
+     "uncertainDays": 1,
+     "publishBy": {
+      "youtube_long": "2026-12-11",
+      "youtube_short": "2026-12-18",
+      "instagram": "2026-12-19",
+      "facebook": "2026-12-18"
+     },
+     "topics": [
+      "दत्तात्रेय कथा"
+     ]
+    },
+    {
+     "event": "Purnima (Full Moon)",
+     "date": "2026-12-23",
+     "uncertainDays": 0,
+     "publishBy": {
+      "youtube_long": "2026-12-11",
+      "youtube_short": "2026-12-18",
+      "instagram": "2026-12-19",
+      "facebook": "2026-12-18"
+     },
+     "topics": [
+      "पूर्णिमा व्रत कथा"
+     ]
+    },
+    {
+     "event": "Saturday (Shani-vaar)",
+     "date": "2026-12-26",
+     "uncertainDays": 0,
+     "publishBy": {
+      "youtube_long": "2026-12-14",
+      "youtube_short": "2026-12-21",
+      "instagram": "2026-12-22",
+      "facebook": "2026-12-21"
+     },
+     "topics": [
+      "शनि देव कथा",
+      "शनि व्रत कथा"
+     ]
+    },
+    {
+     "event": "Saturday (Shani-vaar)",
+     "date": "2027-01-02",
+     "uncertainDays": 0,
+     "publishBy": {
+      "youtube_long": "2026-12-21",
+      "youtube_short": "2026-12-28",
+      "instagram": "2026-12-29",
+      "facebook": "2026-12-28"
+     },
+     "topics": [
+      "शनि देव कथा",
+      "शनि व्रत कथा"
+     ]
+    },
+    {
+     "event": "Krishna Ekadashi",
+     "date": "2027-01-03",
+     "uncertainDays": 0,
+     "publishBy": {
+      "youtube_long": "2026-12-22",
+      "youtube_short": "2026-12-29",
+      "instagram": "2026-12-30",
+      "facebook": "2026-12-29"
+     },
+     "topics": [
+      "एकादशी व्रत कथा",
+      "एकादशी की कहानी"
+     ]
+    },
+    {
+     "event": "Masik Shivratri",
+     "date": "2027-01-06",
+     "uncertainDays": 0,
+     "publishBy": {
+      "youtube_long": "2026-12-25",
+      "youtube_short": "2027-01-01",
+      "instagram": "2027-01-02",
+      "facebook": "2027-01-01"
+     },
+     "topics": [
+      "शिवरात्रि कथा",
+      "शिव पूजा कथा"
+     ]
+    },
+    {
+     "event": "Amavasya (No Moon)",
+     "date": "2027-01-07",
+     "uncertainDays": 0,
+     "publishBy": {
+      "youtube_long": "2026-12-26",
+      "youtube_short": "2027-01-02",
+      "instagram": "2027-01-03",
+      "facebook": "2027-01-02"
+     },
+     "topics": [
+      "अमावस्या कथा",
+      "पितृ दोष कथा"
+     ]
+    },
+    {
+     "event": "Saturday (Shani-vaar)",
+     "date": "2027-01-09",
+     "uncertainDays": 0,
+     "publishBy": {
+      "youtube_long": "2026-12-28",
+      "youtube_short": "2027-01-04",
+      "instagram": "2027-01-05",
+      "facebook": "2027-01-04"
+     },
+     "topics": [
+      "शनि देव कथा",
+      "शनि व्रत कथा"
+     ]
+    },
+    {
+     "event": "Makar Sankranti",
+     "date": "2027-01-14",
+     "uncertainDays": 1,
+     "publishBy": {
+      "youtube_long": "2027-01-02",
+      "youtube_short": "2027-01-09",
+      "instagram": "2027-01-10",
+      "facebook": "2027-01-09"
+     },
+     "topics": [
+      "भीष्म पितामह उत्तरायण",
+      "सूर्य कर्ण कथा"
+     ]
+    },
+    {
+     "event": "Saturday (Shani-vaar)",
+     "date": "2027-01-16",
+     "uncertainDays": 0,
+     "publishBy": {
+      "youtube_long": "2027-01-04",
+      "youtube_short": "2027-01-11",
+      "instagram": "2027-01-12",
+      "facebook": "2027-01-11"
+     },
+     "topics": [
+      "शनि देव कथा",
+      "शनि व्रत कथा"
+     ]
+    }
+   ],
+   "reddit": null
+  },
+  "mythology-world": {
+   "label": "World mythology (Greek, Norse, Egyptian, Mesopotamian, Japanese, Maya...)",
+   "queries": [
+    "ग्रीक पौराणिक कथा",
+    "नॉर्स पौराणिक कथा",
+    "मिस्र की पौराणिक कथा",
+    "ग्रीक देवता कहानी",
+    "zeus mythology story hindi",
+    "odin norse mythology hindi",
+    "egyptian mythology story hindi",
+    "world mythology explained hindi",
+    "ग्रीक पौराणिक कथाएँ",
+    "ग्रीक पौराणिक कथाएं"
+   ],
+   "source": {
+    "youtube": "outliers-kathaaya-mythology-world-2027-01-2026-12-21.json",
+    "quotaUnits": 1177,
+    "instagramHandles": 0
+   },
+   "platforms": {
+    "youtube_long": [
+     {
+      "topic": "world mythology explained hindi",
+      "pillar": "mythology-world",
+      "n": 8,
+      "medViewsPerDay": 6886,
+      "medViewsPerSub": 53.04,
+      "share100k": 0.75,
+      "share1M": 0.38,
+      "score": 2.735,
+      "trending": true,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "The Complete Story of Greek Mythology | Explained in Hindi",
+        "url": "https://youtu.be/lFAvSjt_2wM",
+        "views": 210192,
+        "subs": 723,
+        "viewsPerSub": 290.7,
+        "channel": "Real History Zone"
+       },
+       {
+        "title": "The Entire Story of Greek Mythology in 33 Minutes Explained",
+        "url": "https://youtu.be/N4wDhJyVyAc",
+        "views": 33228,
+        "subs": 167,
+        "viewsPerSub": 199,
+        "channel": "PalevoUP"
+       },
+       {
+        "title": "Every Mythology in the World Explained",
+        "url": "https://youtu.be/6KvVOIqUHs4",
+        "views": 1986902,
+        "subs": 12600,
+        "viewsPerSub": 157.7,
+        "channel": "Mythological Man"
+       }
+      ]
+     },
+     {
+      "topic": "ग्रीक पौराणिक कथा",
+      "pillar": "mythology-world",
+      "n": 4,
+      "medViewsPerDay": 16540,
+      "medViewsPerSub": 38.69,
+      "share100k": 1,
+      "share1M": 0.75,
+      "score": 2.654,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Every Mythology in the World Explained",
+        "url": "https://youtu.be/6KvVOIqUHs4",
+        "views": 1986902,
+        "subs": 12600,
+        "viewsPerSub": 157.7,
+        "channel": "Mythological Man"
+       },
+       {
+        "title": "Every God in Greek Mythology Explained in 25 Minutes",
+        "url": "https://youtu.be/sp--PzI3Yz0",
+        "views": 1130762,
+        "subs": 16700,
+        "viewsPerSub": 67.7,
+        "channel": "Yorp"
+       },
+       {
+        "title": "GREEK MYTHOLOGY in 16 minutes",
+        "url": "https://youtu.be/7_yCBtjpqCg",
+        "views": 966588,
+        "subs": 100000,
+        "viewsPerSub": 9.7,
+        "channel": "Unknown Frequencies"
+       }
+      ]
+     },
+     {
+      "topic": "ग्रीक पौराणिक कथाएँ",
+      "pillar": "mythology-world",
+      "n": 4,
+      "medViewsPerDay": 16540,
+      "medViewsPerSub": 38.69,
+      "share100k": 1,
+      "share1M": 0.75,
+      "score": 2.654,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Every Mythology in the World Explained",
+        "url": "https://youtu.be/6KvVOIqUHs4",
+        "views": 1986902,
+        "subs": 12600,
+        "viewsPerSub": 157.7,
+        "channel": "Mythological Man"
+       },
+       {
+        "title": "Every God in Greek Mythology Explained in 25 Minutes",
+        "url": "https://youtu.be/sp--PzI3Yz0",
+        "views": 1130762,
+        "subs": 16700,
+        "viewsPerSub": 67.7,
+        "channel": "Yorp"
+       },
+       {
+        "title": "GREEK MYTHOLOGY in 16 minutes",
+        "url": "https://youtu.be/7_yCBtjpqCg",
+        "views": 966588,
+        "subs": 100000,
+        "viewsPerSub": 9.7,
+        "channel": "Unknown Frequencies"
+       }
+      ]
+     },
+     {
+      "topic": "ग्रीक पौराणिक कथाएं",
+      "pillar": "mythology-world",
+      "n": 4,
+      "medViewsPerDay": 16540,
+      "medViewsPerSub": 38.69,
+      "share100k": 1,
+      "share1M": 0.75,
+      "score": 2.654,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Every Mythology in the World Explained",
+        "url": "https://youtu.be/6KvVOIqUHs4",
+        "views": 1986902,
+        "subs": 12600,
+        "viewsPerSub": 157.7,
+        "channel": "Mythological Man"
+       },
+       {
+        "title": "Every God in Greek Mythology Explained in 25 Minutes",
+        "url": "https://youtu.be/sp--PzI3Yz0",
+        "views": 1130762,
+        "subs": 16700,
+        "viewsPerSub": 67.7,
+        "channel": "Yorp"
+       },
+       {
+        "title": "GREEK MYTHOLOGY in 16 minutes",
+        "url": "https://youtu.be/7_yCBtjpqCg",
+        "views": 966588,
+        "subs": 100000,
+        "viewsPerSub": 9.7,
+        "channel": "Unknown Frequencies"
+       }
+      ]
+     },
+     {
+      "topic": "zeus mythology story hindi",
+      "pillar": "mythology-world",
+      "n": 12,
+      "medViewsPerDay": 9679,
+      "medViewsPerSub": 58,
+      "share100k": 0.83,
+      "share1M": 0.33,
+      "score": 2.447,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "The Complete Story of Greek Mythology | Explained in Hindi",
+        "url": "https://youtu.be/lFAvSjt_2wM",
+        "views": 210192,
+        "subs": 723,
+        "viewsPerSub": 290.7,
+        "channel": "Real History Zone"
+       },
+       {
+        "title": "Typhon the Monster Tore Zeus Apart… But Medusa Loved Him Before the Gods bury him , 4k AI ",
+        "url": "https://youtu.be/Ooa6RQvjxD8",
+        "views": 1267968,
+        "subs": 5080,
+        "viewsPerSub": 249.6,
+        "channel": "CinemAIc Universe"
+       },
+       {
+        "title": "The Entire Story of Greek Mythology in 33 Minutes Explained",
+        "url": "https://youtu.be/N4wDhJyVyAc",
+        "views": 33228,
+        "subs": 167,
+        "viewsPerSub": 199,
+        "channel": "PalevoUP"
+       }
+      ]
+     },
+     {
+      "topic": "ग्रीक देवता कहानी",
+      "pillar": "mythology-world",
+      "n": 9,
+      "medViewsPerDay": 8560,
+      "medViewsPerSub": 67.71,
+      "share100k": 1,
+      "share1M": 0.22,
+      "score": 2.4,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "The Complete Story of Greek Mythology | Explained in Hindi",
+        "url": "https://youtu.be/lFAvSjt_2wM",
+        "views": 210192,
+        "subs": 723,
+        "viewsPerSub": 290.7,
+        "channel": "Real History Zone"
+       },
+       {
+        "title": "The 12 Titans: The Gods Zeus Buried Alive (UNTOLD Story)",
+        "url": "https://youtu.be/Sy_tGnXfMfo",
+        "views": 333916,
+        "subs": 1810,
+        "viewsPerSub": 184.5,
+        "channel": "Mortal Myths"
+       },
+       {
+        "title": "Every Mythology in the World Explained",
+        "url": "https://youtu.be/6KvVOIqUHs4",
+        "views": 1986902,
+        "subs": 12600,
+        "viewsPerSub": 157.7,
+        "channel": "Mythological Man"
+       }
+      ]
+     },
+     {
+      "topic": "egyptian mythology story hindi",
+      "pillar": "mythology-world",
+      "n": 11,
+      "medViewsPerDay": 6891,
+      "medViewsPerSub": 53.44,
+      "share100k": 0.82,
+      "share1M": 0.36,
+      "score": 2.375,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "मिस्र का सम्पूर्ण इतिहास | The Entire History of Ancient Egypt | Hindi Documentary",
+        "url": "https://youtu.be/LhT120FGidE",
+        "views": 116263,
+        "subs": 381,
+        "viewsPerSub": 305.1,
+        "channel": "Hisorect"
+       },
+       {
+        "title": "The Complete Story of Greek Mythology | Explained in Hindi",
+        "url": "https://youtu.be/lFAvSjt_2wM",
+        "views": 210192,
+        "subs": 723,
+        "viewsPerSub": 290.7,
+        "channel": "Real History Zone"
+       },
+       {
+        "title": "Is MONSTER Ne Satta Ke Laalach Mein Poori Duniya Ko Tabah Karne Ki Thaan Li! 😱 |Gods of E",
+        "url": "https://youtu.be/XVXAggzFq-8",
+        "views": 81540,
+        "subs": 432,
+        "viewsPerSub": 188.8,
+        "channel": "Marry Explainer"
+       }
+      ]
+     },
+     {
+      "topic": "मिस्र की पौराणिक कथा",
+      "pillar": "mythology-world",
+      "n": 8,
+      "medViewsPerDay": 2091,
+      "medViewsPerSub": 18.41,
+      "share100k": 0.38,
+      "share1M": 0,
+      "score": 1.918,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "22 मौतें और एक श्राप | तूतनखामुन की पूरी कहानी | Tutankhamun Curse",
+        "url": "https://youtu.be/vYB9QKCWNQo",
+        "views": 34741,
+        "subs": 113,
+        "viewsPerSub": 307.4,
+        "channel": "sana"
+       },
+       {
+        "title": "Is MONSTER Ne Satta Ke Laalach Mein Poori Duniya Ko Tabah Karne Ki Thaan Li! 😱 |Gods of E",
+        "url": "https://youtu.be/XVXAggzFq-8",
+        "views": 81540,
+        "subs": 432,
+        "viewsPerSub": 188.8,
+        "channel": "Marry Explainer"
+       },
+       {
+        "title": "The Entire Story of Egyptian Mythology Like You've Never Seen It Before",
+        "url": "https://youtu.be/oyP8KosraBQ",
+        "views": 21072,
+        "subs": 458,
+        "viewsPerSub": 46,
+        "channel": "Sorcerers & Storytellers"
+       }
+      ]
+     },
+     {
+      "topic": "odin norse mythology hindi",
+      "pillar": "mythology-world",
+      "n": 4,
+      "medViewsPerDay": 1443,
+      "medViewsPerSub": 5.73,
+      "share100k": 0.25,
+      "share1M": 0.25,
+      "score": 1.82,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "THOR: The Last War of the Gods | Part 1",
+        "url": "https://youtu.be/nw9P8KIa_vc",
+        "views": 1680764,
+        "subs": 274000,
+        "viewsPerSub": 6.1,
+        "channel": "The Next Show | Stories That Feel Like Movies"
+       },
+       {
+        "title": "THE GODS OF MY FATHER | Odin, Thor & Ancient Norse Folk",
+        "url": "https://youtu.be/5dbVa-Z6rJs",
+        "views": 26248,
+        "subs": 23500,
+        "viewsPerSub": 1.1,
+        "channel": "Ulfrheim"
+       }
+      ]
+     },
+     {
+      "topic": "नॉर्स पौराणिक कथा",
+      "pillar": "mythology-world",
+      "n": 8,
+      "medViewsPerDay": 1250,
+      "medViewsPerSub": 4.14,
+      "share100k": 0.38,
+      "share1M": 0.13,
+      "score": 1.728,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Every Mythology in the World Explained",
+        "url": "https://youtu.be/6KvVOIqUHs4",
+        "views": 1986902,
+        "subs": 12600,
+        "viewsPerSub": 157.7,
+        "channel": "Mythological Man"
+       },
+       {
+        "title": "Why God of War Ragnarok SUCKS at Adapting Norse Mythology",
+        "url": "https://youtu.be/x3RW9-92jHQ",
+        "views": 125192,
+        "subs": 4920,
+        "viewsPerSub": 25.4,
+        "channel": "Legendary Brodie"
+       },
+       {
+        "title": "Every Mythical Wolf Creature Explained | Fenrir, Garm, Amarok & More",
+        "url": "https://youtu.be/B60PZ_-bp-Y",
+        "views": 60797,
+        "subs": 3920,
+        "viewsPerSub": 15.5,
+        "channel": "Random"
+       }
+      ]
+     }
+    ],
+    "youtube_short": [
+     {
+      "topic": "egyptian mythology story hindi",
+      "pillar": "mythology-world",
+      "n": 4,
+      "medViewsPerDay": 45287,
+      "medViewsPerSub": 122.03,
+      "share100k": 1,
+      "share1M": 0.75,
+      "score": 2.971,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "രാമനും സീതയും ഈജിപ്തിലും ഉണ്ടായിരുന്നോ? 😳 | Ramayana vs Egyptian Mythology",
+        "url": "https://youtu.be/AbnHWV0wrCs",
+        "views": 237861,
+        "subs": 358,
+        "viewsPerSub": 664.4,
+        "channel": "ayyo!"
+       },
+       {
+        "title": "This Ramayana Theory Will make You Speechless!🚩 | Jai Shree Ram 🙏| Part 2 | #ramayan #ja",
+        "url": "https://youtu.be/B8S5IMrAvrQ",
+        "views": 6033460,
+        "subs": 41800,
+        "viewsPerSub": 144.3,
+        "channel": "Got It"
+       },
+       {
+        "title": "The 7 Biggest Serpents in Mythology — The Last Has No End",
+        "url": "https://youtu.be/psSUcKziG3Y",
+        "views": 2692354,
+        "subs": 27000,
+        "viewsPerSub": 99.7,
+        "channel": "Hushsy"
+       }
+      ]
+     },
+     {
+      "topic": "ग्रीक पौराणिक कथाएं",
+      "pillar": "mythology-world",
+      "n": 8,
+      "medViewsPerDay": 29162,
+      "medViewsPerSub": 13.07,
+      "share100k": 1,
+      "share1M": 0.75,
+      "score": 2.687,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "📜 Greek Myth Lost Its Tragedy",
+        "url": "https://youtu.be/VwN16lEyLm4",
+        "views": 2052274,
+        "subs": 45100,
+        "viewsPerSub": 45.5,
+        "channel": "Zaylen"
+       },
+       {
+        "title": "The Real Story of Medusa | Greek Mythology Explained",
+        "url": "https://youtu.be/lo8jeo4HTWo",
+        "views": 913349,
+        "subs": 24000,
+        "viewsPerSub": 38.1,
+        "channel": "K12"
+       },
+       {
+        "title": "Best Olympus Meeting in Percy Jackson #greekmythology",
+        "url": "https://youtu.be/P1RwaIHdNQ4",
+        "views": 1390676,
+        "subs": 60700,
+        "viewsPerSub": 22.9,
+        "channel": "Orbis Mala 🌱"
+       }
+      ]
+     },
+     {
+      "topic": "ग्रीक पौराणिक कथा",
+      "pillar": "mythology-world",
+      "n": 7,
+      "medViewsPerDay": 26528,
+      "medViewsPerSub": 17.24,
+      "share100k": 1,
+      "share1M": 0.71,
+      "score": 2.678,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "The Real Story of Medusa | Greek Mythology Explained",
+        "url": "https://youtu.be/lo8jeo4HTWo",
+        "views": 913349,
+        "subs": 24000,
+        "viewsPerSub": 38.1,
+        "channel": "K12"
+       },
+       {
+        "title": "Best Olympus Meeting in Percy Jackson #greekmythology",
+        "url": "https://youtu.be/P1RwaIHdNQ4",
+        "views": 1390676,
+        "subs": 60700,
+        "viewsPerSub": 22.9,
+        "channel": "Orbis Mala 🌱"
+       },
+       {
+        "title": "Whoever can string my husband's old bow #greekmythology",
+        "url": "https://youtu.be/QhvGiX0KfuE",
+        "views": 759694,
+        "subs": 33600,
+        "viewsPerSub": 22.6,
+        "channel": "Nicomeetssiren"
+       }
+      ]
+     },
+     {
+      "topic": "ग्रीक पौराणिक कथाएँ",
+      "pillar": "mythology-world",
+      "n": 10,
+      "medViewsPerDay": 15408,
+      "medViewsPerSub": 8.97,
+      "share100k": 1,
+      "share1M": 0.3,
+      "score": 2.384,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "The Real Story of Medusa | Greek Mythology Explained",
+        "url": "https://youtu.be/lo8jeo4HTWo",
+        "views": 913349,
+        "subs": 24000,
+        "viewsPerSub": 38.1,
+        "channel": "K12"
+       },
+       {
+        "title": "Who is actually the strongest Greek God?",
+        "url": "https://youtu.be/BV9fLdbTT4k",
+        "views": 1701956,
+        "subs": 98700,
+        "viewsPerSub": 17.2,
+        "channel": "Retroyap"
+       },
+       {
+        "title": "The only goddess Zeus feared! #greekmythology #animation",
+        "url": "https://youtu.be/dJ8eg_tj1Hs",
+        "views": 518127,
+        "subs": 33600,
+        "viewsPerSub": 15.4,
+        "channel": "Nicomeetssiren"
+       }
+      ]
+     },
+     {
+      "topic": "ग्रीक देवता कहानी",
+      "pillar": "mythology-world",
+      "n": 6,
+      "medViewsPerDay": 18603,
+      "medViewsPerSub": 1.74,
+      "share100k": 1,
+      "share1M": 0.5,
+      "score": 2.373,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Why Hades Never Cheated?",
+        "url": "https://youtu.be/JoqQXFYKjoU",
+        "views": 2447045,
+        "subs": 49900,
+        "viewsPerSub": 49,
+        "channel": "Sybaris Central"
+       },
+       {
+        "title": "Who is actually the strongest Greek God?",
+        "url": "https://youtu.be/BV9fLdbTT4k",
+        "views": 1701956,
+        "subs": 98700,
+        "viewsPerSub": 17.2,
+        "channel": "Retroyap"
+       },
+       {
+        "title": "Greek Gods Kratos Never Actually Killed",
+        "url": "https://youtu.be/C9MVNOYwCYM",
+        "views": 132115,
+        "subs": 49900,
+        "viewsPerSub": 2.6,
+        "channel": "Sybaris Central"
+       }
+      ]
+     },
+     {
+      "topic": "zeus mythology story hindi",
+      "pillar": "mythology-world",
+      "n": 3,
+      "medViewsPerDay": 11708,
+      "medViewsPerSub": 0.34,
+      "share100k": 0.67,
+      "share1M": 0.33,
+      "score": 2.16,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "The only goddess Zeus feared! #greekmythology #animation",
+        "url": "https://youtu.be/dJ8eg_tj1Hs",
+        "views": 518127,
+        "subs": 33600,
+        "viewsPerSub": 15.4,
+        "channel": "Nicomeetssiren"
+       },
+       {
+        "title": "पोसाइडन ने शहर डुबाने की धमकी दी…फिर जो हुआ😱🌊 #shorts",
+        "url": "https://youtu.be/dTJOrcmBvys",
+        "views": 1336371,
+        "subs": 3970000,
+        "viewsPerSub": 0.3,
+        "channel": "az factz"
+       },
+       {
+        "title": "Zeus vs Titans🔥 God of War Ragnarok Hindi dubbed edit ❤️ #godofwarragnarok #shorts",
+        "url": "https://youtu.be/G-6gn_64WLY",
+        "views": 71217,
+        "subs": 242000,
+        "viewsPerSub": 0.3,
+        "channel": "TEAM MJN"
+       }
+      ]
+     },
+     {
+      "topic": "world mythology explained hindi",
+      "pillar": "mythology-world",
+      "n": 5,
+      "medViewsPerDay": 194,
+      "medViewsPerSub": 22.95,
+      "share100k": 0.4,
+      "share1M": 0.2,
+      "score": 1.703,
+      "trending": true,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "The 10 Tallest Giants in Mythology — Then the Scale Breaks",
+        "url": "https://youtu.be/256Z42hWKGA",
+        "views": 3735141,
+        "subs": 27000,
+        "viewsPerSub": 138.3,
+        "channel": "Hushsy"
+       },
+       {
+        "title": "Most Powerful God in Hinduism?",
+        "url": "https://youtu.be/_kRDnpnX5KM",
+        "views": 524526,
+        "subs": 7560,
+        "viewsPerSub": 69.4,
+        "channel": "Myth & Mithya."
+       }
+      ]
+     },
+     {
+      "topic": "मिस्र की पौराणिक कथा",
+      "pillar": "mythology-world",
+      "n": 7,
+      "medViewsPerDay": 1225,
+      "medViewsPerSub": 1.34,
+      "share100k": 0.14,
+      "share1M": 0.14,
+      "score": 1.661,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "This Ramayana Theory Will make You Speechless!🚩 | Jai Shree Ram 🙏| Part 2 | #ramayan #ja",
+        "url": "https://youtu.be/B8S5IMrAvrQ",
+        "views": 6033460,
+        "subs": 41800,
+        "viewsPerSub": 144.3,
+        "channel": "Got It"
+       },
+       {
+        "title": "Is Egypt Telling the Ramayana? 🇪🇬 Ramesses & Sitre | Ramayana",
+        "url": "https://youtu.be/JMS54i1okgs",
+        "views": 94558,
+        "subs": 5460,
+        "viewsPerSub": 17.3,
+        "channel": "Beyond  Reality Journals"
+       },
+       {
+        "title": "Rama and Sita in Ancient Egypt? The Strange Parallels",
+        "url": "https://youtu.be/avxJgSJRhm4",
+        "views": 36194,
+        "subs": 27000,
+        "viewsPerSub": 1.3,
+        "channel": "Hushsy"
+       }
+      ]
+     },
+     {
+      "topic": "odin norse mythology hindi",
+      "pillar": "mythology-world",
+      "n": 11,
+      "medViewsPerDay": 650,
+      "medViewsPerSub": 6.69,
+      "share100k": 0.27,
+      "share1M": 0.18,
+      "score": 1.639,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "You Were Born as Fenrir 🐺 #shorts  #mythology  #norsemythology  #fenrir  #animation",
+        "url": "https://youtu.be/hfrxWzZIwJE",
+        "views": 1102006,
+        "subs": 11900,
+        "viewsPerSub": 92.6,
+        "channel": "ChollShorts"
+       },
+       {
+        "title": "You Were Born as Sleipnir 🐴 #shorts  #mythology  #norsemythology  #sleipnir  #animation",
+        "url": "https://youtu.be/vuOZhBbNURk",
+        "views": 278669,
+        "subs": 11900,
+        "viewsPerSub": 23.4,
+        "channel": "ChollShorts"
+       },
+       {
+        "title": "Odin knew exactly how Ragnarok ends",
+        "url": "https://youtu.be/pz5FJyAEmXI",
+        "views": 1120893,
+        "subs": 68700,
+        "viewsPerSub": 16.3,
+        "channel": "Henreeeology"
+       }
+      ]
+     },
+     {
+      "topic": "नॉर्स पौराणिक कथा",
+      "pillar": "mythology-world",
+      "n": 7,
+      "medViewsPerDay": 151,
+      "medViewsPerSub": 1.72,
+      "share100k": 0,
+      "share1M": 0,
+      "score": 1.178,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": []
+     }
+    ],
+    "instagram": [],
+    "facebook": [
+     {
+      "topic": "world mythology explained hindi",
+      "pillar": "mythology-world",
+      "score": 0.846,
+      "basis": "proxy: YouTube long 1.00, Shorts 0.57, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "ग्रीक पौराणिक कथा",
+      "pillar": "mythology-world",
+      "score": 0.769,
+      "basis": "proxy: YouTube long 0.97, Shorts 0.90, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "ग्रीक पौराणिक कथाएं",
+      "pillar": "mythology-world",
+      "score": 0.769,
+      "basis": "proxy: YouTube long 0.97, Shorts 0.90, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "ग्रीक पौराणिक कथाएँ",
+      "pillar": "mythology-world",
+      "score": 0.754,
+      "basis": "proxy: YouTube long 0.97, Shorts 0.80, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "egyptian mythology story hindi",
+      "pillar": "mythology-world",
+      "score": 0.728,
+      "basis": "proxy: YouTube long 0.87, Shorts 1.00, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "reel + carousel"
+     },
+     {
+      "topic": "ग्रीक देवता कहानी",
+      "pillar": "mythology-world",
+      "score": 0.702,
+      "basis": "proxy: YouTube long 0.88, Shorts 0.80, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "zeus mythology story hindi",
+      "pillar": "mythology-world",
+      "score": 0.701,
+      "basis": "proxy: YouTube long 0.89, Shorts 0.73, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "मिस्र की पौराणिक कथा",
+      "pillar": "mythology-world",
+      "score": 0.57,
+      "basis": "proxy: YouTube long 0.70, Shorts 0.56, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "odin norse mythology hindi",
+      "pillar": "mythology-world",
+      "score": 0.549,
+      "basis": "proxy: YouTube long 0.67, Shorts 0.55, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "नॉर्स पौराणिक कथा",
+      "pillar": "mythology-world",
+      "score": 0.507,
+      "basis": "proxy: YouTube long 0.63, Shorts 0.40, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     }
+    ]
+   },
+   "festival_plan": [],
+   "reddit": null
+  },
+  "psychology": {
+   "label": "Psychology (everyday mind, behaviour, relationships)",
+   "queries": [
+    "मनोविज्ञान तथ्य",
+    "व्यवहार मनोविज्ञान",
+    "रिश्तों का मनोविज्ञान",
+    "psychology facts hindi",
+    "human behavior psychology hindi",
+    "mind psychology facts",
+    "मनोविज्ञान तथ्यों",
+    "1000 मनोविज्ञान तथ्यों pdf",
+    "love मनोविज्ञान तथ्यों",
+    "महिला मनोविज्ञान तथ्य"
+   ],
+   "source": {
+    "youtube": "outliers-kathaaya-psychology-2027-01-2026-12-21.json",
+    "quotaUnits": 1175,
+    "instagramHandles": 3
+   },
+   "platforms": {
+    "youtube_long": [
+     {
+      "topic": "human behavior psychology hindi",
+      "pillar": "psychology",
+      "n": 4,
+      "medViewsPerDay": 156582,
+      "medViewsPerSub": 0.68,
+      "share100k": 1,
+      "share1M": 1,
+      "score": 2.942,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "5 Illegal Hacks To Attract Anyone In Class 💀",
+        "url": "https://youtu.be/7itNHRX_y6g",
+        "views": 1212107,
+        "subs": 461000,
+        "viewsPerSub": 2.6,
+        "channel": "Darkful Mind"
+       },
+       {
+        "title": "Andrew Huberman: Become Mentally Dangerous With These Daily Habits | FO556 Raj Shamani",
+        "url": "https://youtu.be/Y566_T-YlNQ",
+        "views": 22133129,
+        "subs": 23700000,
+        "viewsPerSub": 0.9,
+        "channel": "Raj Shamani"
+       },
+       {
+        "title": "The Psychology Of Seduction: How To Become Impossible To Ignore | Robert Greene | FO565 Ra",
+        "url": "https://youtu.be/p4qPp_3_f2Y",
+        "views": 10148744,
+        "subs": 23700000,
+        "viewsPerSub": 0.4,
+        "channel": "Raj Shamani"
+       }
+      ]
+     },
+     {
+      "topic": "व्यवहार मनोविज्ञान",
+      "pillar": "psychology",
+      "n": 8,
+      "medViewsPerDay": 52062,
+      "medViewsPerSub": 8.03,
+      "share100k": 1,
+      "share1M": 0.75,
+      "score": 2.774,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "जो लोग सबसे रिश्ता तोड़ लेते हैं, उनका मनोविज्ञान समझिए | Human Psychology | Guruji Callin",
+        "url": "https://youtu.be/sSVnqPjS65o",
+        "views": 2516768,
+        "subs": 8590,
+        "viewsPerSub": 293,
+        "channel": "Guruji Calling"
+       },
+       {
+        "title": "जो महिलाएं बार-बार पुराने कपड़े पहनती हैं, उनकी साइकोलॉजी जानकर हैरान रह जाएंगे!😱Vikas Di",
+        "url": "https://youtu.be/j3YzfgJmpnk",
+        "views": 2064584,
+        "subs": 12500,
+        "viewsPerSub": 165.2,
+        "channel": "LifeMotivation "
+       },
+       {
+        "title": "जो पुरुष अपनी DP नहीं बदलते उनकी साइकोलॉजी। VikasDivyakirti Sir",
+        "url": "https://youtu.be/1jcbxwblxXI",
+        "views": 5640123,
+        "subs": 46300,
+        "viewsPerSub": 121.8,
+        "channel": "Agni Motivation"
+       }
+      ]
+     },
+     {
+      "topic": "महिला मनोविज्ञान तथ्य",
+      "pillar": "psychology",
+      "n": 6,
+      "medViewsPerDay": 10068,
+      "medViewsPerSub": 152.62,
+      "share100k": 1,
+      "share1M": 0.17,
+      "score": 2.489,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "उम्रदराज महिला से संबंध बनाने की बात कैसे करें? जानिए 3 खास तरीके | Woman Psychology ",
+        "url": "https://youtu.be/SD8UwVm_SDI",
+        "views": 1550115,
+        "subs": 4450,
+        "viewsPerSub": 348.3,
+        "channel": "घर संसार की बातें"
+       },
+       {
+        "title": "पराई औरत 3 चीजें मांगने लगे तो समझ लेना सबंध चाहती हैं 👉| Women Psychology",
+        "url": "https://youtu.be/PHRPMOnIy2w",
+        "views": 667073,
+        "subs": 3560,
+        "viewsPerSub": 187.4,
+        "channel": "Alfaaz Dil ke 4.0"
+       },
+       {
+        "title": "High Value Woman बनने के 9 तरीके, हर महिला को ये बातें सीखनी चाहिए",
+        "url": "https://youtu.be/7pqI7AUmNpA",
+        "views": 495536,
+        "subs": 3040,
+        "viewsPerSub": 163,
+        "channel": "Nari Psychology"
+       }
+      ]
+     },
+     {
+      "topic": "रिश्तों का मनोविज्ञान",
+      "pillar": "psychology",
+      "n": 7,
+      "medViewsPerDay": 3200,
+      "medViewsPerSub": 49.24,
+      "share100k": 0.43,
+      "share1M": 0.14,
+      "score": 2.136,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "जो लोग सबसे रिश्ता तोड़ लेते हैं, उनका मनोविज्ञान समझिए | Human Psychology | Guruji Callin",
+        "url": "https://youtu.be/sSVnqPjS65o",
+        "views": 2516768,
+        "subs": 8590,
+        "viewsPerSub": 293,
+        "channel": "Guruji Calling"
+       },
+       {
+        "title": "PSYCHOLOGY OF MEN WHO LET WOMEN GO",
+        "url": "https://youtu.be/5aI6icg7bVU",
+        "views": 558587,
+        "subs": 4360,
+        "viewsPerSub": 128.1,
+        "channel": "The Grug Files"
+       },
+       {
+        "title": "Tarn Female Friend Into Attraction in 3 Minutes Proven Love Psychology Secrets",
+        "url": "https://youtu.be/PrrmBo_IQgA",
+        "views": 78748,
+        "subs": 1050,
+        "viewsPerSub": 75,
+        "channel": "THE Relationship Goals "
+       }
+      ]
+     }
+    ],
+    "youtube_short": [
+     {
+      "topic": "human behavior psychology hindi",
+      "pillar": "psychology",
+      "n": 6,
+      "medViewsPerDay": 90341,
+      "medViewsPerSub": 28.88,
+      "share100k": 1,
+      "share1M": 1,
+      "score": 3.073,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "तुलना आपकी खुशी छीन लेती है #PsychologyFacts #HumanPsychology #HumanBehavior #MindFacts #L",
+        "url": "https://youtu.be/n5xkhnTXGUI",
+        "views": 2723712,
+        "subs": 27400,
+        "viewsPerSub": 99.4,
+        "channel": "Truth Deep"
+       },
+       {
+        "title": "3 Eye Contact Tricks That Show Confidence #mindset",
+        "url": "https://youtu.be/Zp6Z-OV8ibo",
+        "views": 6098441,
+        "subs": 63500,
+        "viewsPerSub": 96,
+        "channel": "S-MIND "
+       },
+       {
+        "title": "Why This Wolf Couldn't Stop Licking the Knife ! #psychology #humanbehavior #wolf",
+        "url": "https://youtu.be/-s6V9QSjbEM",
+        "views": 1935921,
+        "subs": 59700,
+        "viewsPerSub": 32.4,
+        "channel": "Thought Xchange"
+       }
+      ]
+     },
+     {
+      "topic": "psychology facts hindi",
+      "pillar": "psychology",
+      "n": 8,
+      "medViewsPerDay": 67749,
+      "medViewsPerSub": 13.46,
+      "share100k": 1,
+      "share1M": 0.75,
+      "score": 2.872,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Most Unfortunate Letters in Name Psychology 🫀🫂 #Shorts",
+        "url": "https://youtu.be/3LS6_nuhrio",
+        "views": 1893591,
+        "subs": 18100,
+        "viewsPerSub": 104.6,
+        "channel": "Explainora x"
+       },
+       {
+        "title": "3 Eye Contact Tricks That Show Confidence #mindset",
+        "url": "https://youtu.be/Zp6Z-OV8ibo",
+        "views": 6098441,
+        "subs": 63500,
+        "viewsPerSub": 96,
+        "channel": "S-MIND "
+       },
+       {
+        "title": "Class Mein Fake Friends Kaise Pehchane? 🧠🔥 | 3 Tests #shorts",
+        "url": "https://youtu.be/wYJtc7Bdb88",
+        "views": 1560524,
+        "subs": 42800,
+        "viewsPerSub": 36.5,
+        "channel": "Motivation Loop"
+       }
+      ]
+     },
+     {
+      "topic": "mind psychology facts",
+      "pillar": "psychology",
+      "n": 12,
+      "medViewsPerDay": 54570,
+      "medViewsPerSub": 16.1,
+      "share100k": 1,
+      "share1M": 0.75,
+      "score": 2.84,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Your Choices Reveal Your True Value 😈🧠 | Psychology Personality Test #Shorts #psychology",
+        "url": "https://youtu.be/G67UNsjpRSo",
+        "views": 2221272,
+        "subs": 42000,
+        "viewsPerSub": 52.9,
+        "channel": "DARK LINE X "
+       },
+       {
+        "title": "Girls Love #psychology #facts #shorts #ytshorts",
+        "url": "https://youtu.be/HvSimNdBYKk",
+        "views": 2524323,
+        "subs": 56500,
+        "viewsPerSub": 44.7,
+        "channel": "Mind Ki Psychology"
+       },
+       {
+        "title": "9 Psychology Facts About Sleep That Will Shock You",
+        "url": "https://youtu.be/IVZBsiAZ7yM",
+        "views": 2901547,
+        "subs": 88400,
+        "viewsPerSub": 32.8,
+        "channel": "Daily Reminderr2"
+       }
+      ]
+     },
+     {
+      "topic": "व्यवहार मनोविज्ञान",
+      "pillar": "psychology",
+      "n": 5,
+      "medViewsPerDay": 59889,
+      "medViewsPerSub": 2.59,
+      "share100k": 1,
+      "share1M": 0.4,
+      "score": 2.62,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Why This Wolf Couldn't Stop Licking the Knife ! #psychology #humanbehavior #wolf",
+        "url": "https://youtu.be/-s6V9QSjbEM",
+        "views": 1935921,
+        "subs": 59700,
+        "viewsPerSub": 32.4,
+        "channel": "Thought Xchange"
+       },
+       {
+        "title": "10 Psychology Tricks That Make You Difficult to Manipuate",
+        "url": "https://youtu.be/BGqgrUKdr1s",
+        "views": 9984577,
+        "subs": 690000,
+        "viewsPerSub": 14.5,
+        "channel": "Abhasa - Mental Health"
+       },
+       {
+        "title": "Do Your Classmates Really Respect You | #shorts #friends #psychology",
+        "url": "https://youtu.be/1etwGXNdI8w",
+        "views": 404378,
+        "subs": 156000,
+        "viewsPerSub": 2.6,
+        "channel": "The Discipline "
+       }
+      ]
+     },
+     {
+      "topic": "महिला मनोविज्ञान तथ्य",
+      "pillar": "psychology",
+      "n": 5,
+      "medViewsPerDay": 8910,
+      "medViewsPerSub": 15.74,
+      "share100k": 1,
+      "share1M": 0.2,
+      "score": 2.28,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Psychology of Women Who Never Chase Men",
+        "url": "https://youtu.be/g2sRBXIWGrk",
+        "views": 300167,
+        "subs": 4040,
+        "viewsPerSub": 74.3,
+        "channel": "PsyKee"
+       },
+       {
+        "title": "शादीशुदा औरतें छुपकर देती हैं ये 4 इशारे 🤫 | Women Psychology #shorts",
+        "url": "https://youtu.be/EpP54IhiXzI",
+        "views": 336578,
+        "subs": 17800,
+        "viewsPerSub": 18.9,
+        "channel": "Payuu"
+       },
+       {
+        "title": "औरत कब मर्द के लिए तड़पने लगती है? 😍 जानिए दिल का राज! ❤️ #shorts",
+        "url": "https://youtu.be/XpsIhCaeVM4",
+        "views": 280183,
+        "subs": 17800,
+        "viewsPerSub": 15.7,
+        "channel": "Payuu"
+       }
+      ]
+     },
+     {
+      "topic": "रिश्तों का मनोविज्ञान",
+      "pillar": "psychology",
+      "n": 8,
+      "medViewsPerDay": 4155,
+      "medViewsPerSub": 15.04,
+      "share100k": 0.38,
+      "share1M": 0.13,
+      "score": 2.088,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "ये 1 गुप्त विद्या समझ लो, रिश्तों में आकर्षण बढ़ेगा! | Female Psychology #Shorts",
+        "url": "https://youtu.be/HzjPwWKdAFw",
+        "views": 931303,
+        "subs": 6760,
+        "viewsPerSub": 137.8,
+        "channel": "DARK LOVE BY PAYUU "
+       },
+       {
+        "title": "What Her Good Night Text Really Means 😳❤️ | Texting Psychology #shorts",
+        "url": "https://youtu.be/RKbfgdnHhWs",
+        "views": 2960485,
+        "subs": 70700,
+        "viewsPerSub": 41.9,
+        "channel": "Mind Secrets"
+       },
+       {
+        "title": "लड़कों को रिलेशनशिप में बस ये 3 चीज़ें चाहिए | Boys Psychology #shorts #relationships #inf",
+        "url": "https://youtu.be/5MXmEX2_1KM",
+        "views": 98820,
+        "subs": 2740,
+        "viewsPerSub": 36.1,
+        "channel": "Aansu Aur Seekh"
+       }
+      ]
+     },
+     {
+      "topic": "love मनोविज्ञान तथ्यों",
+      "pillar": "psychology",
+      "n": 12,
+      "medViewsPerDay": 5957,
+      "medViewsPerSub": 4.81,
+      "share100k": 1,
+      "share1M": 0.08,
+      "score": 2.065,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Girls Love #psychology #facts #shorts #ytshorts",
+        "url": "https://youtu.be/HvSimNdBYKk",
+        "views": 2524323,
+        "subs": 56500,
+        "viewsPerSub": 44.7,
+        "channel": "Mind Ki Psychology"
+       },
+       {
+        "title": "3 Signs Your Crush Secretly Likes You ❤️👀 | Love Psychology #shorts #viral",
+        "url": "https://youtu.be/wfUyhaOFPoE",
+        "views": 287782,
+        "subs": 21700,
+        "viewsPerSub": 13.3,
+        "channel": "Phyco Fact"
+       },
+       {
+        "title": "Dark Female Psychology  #motivation#statusX#life_lessons#english_quotes#trending#viral#sho",
+        "url": "https://youtu.be/PmTLbw-8d0I",
+        "views": 565386,
+        "subs": 47800,
+        "viewsPerSub": 11.8,
+        "channel": "Love That Matters"
+       }
+      ]
+     },
+     {
+      "topic": "मनोविज्ञान तथ्य",
+      "pillar": "psychology",
+      "n": 13,
+      "medViewsPerDay": 5621,
+      "medViewsPerSub": 5.62,
+      "share100k": 0.77,
+      "share1M": 0,
+      "score": 2.039,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Dark Human Psychology Facts 🤯🧠|#shorts#psychology#motivation#quotes#deepquotes #ytshorts",
+        "url": "https://youtu.be/ER9xdVeEaDM",
+        "views": 985005,
+        "subs": 14200,
+        "viewsPerSub": 69.4,
+        "channel": "@motivation_points"
+       },
+       {
+        "title": "What Happens If Friendship Survives Everything | Psychology Explained. #facts #psychology",
+        "url": "https://youtu.be/uya-In1yaLY",
+        "views": 110451,
+        "subs": 4180,
+        "viewsPerSub": 26.4,
+        "channel": "Zenith Decodes"
+       },
+       {
+        "title": "3 DANGEROUS Psychology Facts 😱 Trust NO ONE Blindly!",
+        "url": "https://youtu.be/JpgrRpzDzgo",
+        "views": 89491,
+        "subs": 5760,
+        "viewsPerSub": 15.5,
+        "channel": "MindAnalyze"
+       }
+      ]
+     },
+     {
+      "topic": "मनोविज्ञान तथ्यों",
+      "pillar": "psychology",
+      "n": 13,
+      "medViewsPerDay": 1711,
+      "medViewsPerSub": 3.21,
+      "share100k": 0.85,
+      "share1M": 0,
+      "score": 1.742,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "6 Psychology Facts That Reveal How Intelligent You Really Are 🧠 | Peak Mindset",
+        "url": "https://youtu.be/oGeYJziGXGc",
+        "views": 147757,
+        "subs": 3990,
+        "viewsPerSub": 37,
+        "channel": "Peak_Mindset_"
+       },
+       {
+        "title": "6 Deep Psychology Facts That Reveal the Hidden Emotions and Struggles Behind Human Behavio",
+        "url": "https://youtu.be/pJkheySnJAY",
+        "views": 148233,
+        "subs": 6900,
+        "viewsPerSub": 21.5,
+        "channel": "Brain Workout"
+       },
+       {
+        "title": "3 DANGEROUS Psychology Facts 😱 Trust NO ONE Blindly!",
+        "url": "https://youtu.be/JpgrRpzDzgo",
+        "views": 89491,
+        "subs": 5760,
+        "viewsPerSub": 15.5,
+        "channel": "MindAnalyze"
+       }
+      ]
+     }
+    ],
+    "instagram": [
+     {
+      "topic": "love मनोविज्ञान तथ्यों",
+      "pillar": "psychology",
+      "matchingPosts": 9,
+      "outlierPosts": 2,
+      "score": 0.889,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "handle": "themindsjournal",
+        "caption": "You can love someone deeply without carrying the weight of their decisions. 🤍 Detachment doesn't always mean walking away or becoming indifferent. Sometimes, i",
+        "likes": 450,
+        "ratio": 6.86,
+        "url": "https://www.instagram.com/p/DhBnnZ_EhLD/"
+       },
+       {
+        "handle": "themindsjournal",
+        "caption": "You were never supposed to make yourself smaller to feel loved by your mother. 🤍 Growing up with a parent who struggled to make room for your feelings, opinion",
+        "likes": 121,
+        "ratio": 1.88,
+        "url": "https://www.instagram.com/p/DhI-a-JCQVD/"
+       }
+      ]
+     },
+     {
+      "topic": "human behavior psychology hindi",
+      "pillar": "psychology",
+      "matchingPosts": 4,
+      "outlierPosts": 1,
+      "score": 0.301,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Depression is NOT just sadness. It’s not about your reel not going viral, or a fight with your partner, or feeling low after a bad day. These are normal human e",
+        "likes": 0,
+        "ratio": 2,
+        "url": "https://www.instagram.com/reel/DLM0CBTSEa_/"
+       },
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Internet today is filled with a lot of noise in the name of Psychology. Many people are labelling their opinions as psychology just to sound credible. A lot of ",
+        "likes": 0,
+        "ratio": 0.43,
+        "url": "https://www.instagram.com/reel/DTpw8GqDERq/"
+       }
+      ]
+     },
+     {
+      "topic": "मनोविज्ञान तथ्य",
+      "pillar": "psychology",
+      "matchingPosts": 4,
+      "outlierPosts": 0,
+      "score": 0,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Once you start looking at Astrology with only slight scepticism and an open mind, you’ll find how shallow and random astrological predictions are. We don’t fall",
+        "likes": 0,
+        "ratio": 0.52,
+        "url": "https://www.instagram.com/reel/DPwOz2kkqwN/"
+       },
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Internet today is filled with a lot of noise in the name of Psychology. Many people are labelling their opinions as psychology just to sound credible. A lot of ",
+        "likes": 0,
+        "ratio": 0.43,
+        "url": "https://www.instagram.com/reel/DTpw8GqDERq/"
+       }
+      ]
+     },
+     {
+      "topic": "व्यवहार मनोविज्ञान",
+      "pillar": "psychology",
+      "matchingPosts": 4,
+      "outlierPosts": 0,
+      "score": 0,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Once you start looking at Astrology with only slight scepticism and an open mind, you’ll find how shallow and random astrological predictions are. We don’t fall",
+        "likes": 0,
+        "ratio": 0.52,
+        "url": "https://www.instagram.com/reel/DPwOz2kkqwN/"
+       },
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Internet today is filled with a lot of noise in the name of Psychology. Many people are labelling their opinions as psychology just to sound credible. A lot of ",
+        "likes": 0,
+        "ratio": 0.43,
+        "url": "https://www.instagram.com/reel/DTpw8GqDERq/"
+       }
+      ]
+     },
+     {
+      "topic": "रिश्तों का मनोविज्ञान",
+      "pillar": "psychology",
+      "matchingPosts": 5,
+      "outlierPosts": 0,
+      "score": 0,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "handle": "themindsjournal",
+        "caption": "Sometimes, what feels familiar isn't what feels healthy. 🤍 If you keep finding yourself drawn to relationships that leave you anxious, confused, or emotionally",
+        "likes": 58,
+        "ratio": 0.92,
+        "url": "https://www.instagram.com/p/DhLw8wjgXKB/"
+       },
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Once you start looking at Astrology with only slight scepticism and an open mind, you’ll find how shallow and random astrological predictions are. We don’t fall",
+        "likes": 0,
+        "ratio": 0.52,
+        "url": "https://www.instagram.com/reel/DPwOz2kkqwN/"
+       }
+      ]
+     },
+     {
+      "topic": "psychology facts hindi",
+      "pillar": "psychology",
+      "matchingPosts": 3,
+      "outlierPosts": 0,
+      "score": 0,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Internet today is filled with a lot of noise in the name of Psychology. Many people are labelling their opinions as psychology just to sound credible. A lot of ",
+        "likes": 0,
+        "ratio": 0.43,
+        "url": "https://www.instagram.com/reel/DTpw8GqDERq/"
+       },
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Yes, there are incompetent and bad therapists… just like in every other field. But that does NOT justify discrediting the entire psychology profession. By that ",
+        "likes": 0,
+        "ratio": 0.17,
+        "url": "https://www.instagram.com/reel/DT8Nji2En1Q/"
+       }
+      ]
+     },
+     {
+      "topic": "mind psychology facts",
+      "pillar": "psychology",
+      "matchingPosts": 4,
+      "outlierPosts": 0,
+      "score": 0,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Once you start looking at Astrology with only slight scepticism and an open mind, you’ll find how shallow and random astrological predictions are. We don’t fall",
+        "likes": 0,
+        "ratio": 0.52,
+        "url": "https://www.instagram.com/reel/DPwOz2kkqwN/"
+       },
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Internet today is filled with a lot of noise in the name of Psychology. Many people are labelling their opinions as psychology just to sound credible. A lot of ",
+        "likes": 0,
+        "ratio": 0.43,
+        "url": "https://www.instagram.com/reel/DTpw8GqDERq/"
+       }
+      ]
+     },
+     {
+      "topic": "मनोविज्ञान तथ्यों",
+      "pillar": "psychology",
+      "matchingPosts": 4,
+      "outlierPosts": 0,
+      "score": 0,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Once you start looking at Astrology with only slight scepticism and an open mind, you’ll find how shallow and random astrological predictions are. We don’t fall",
+        "likes": 0,
+        "ratio": 0.52,
+        "url": "https://www.instagram.com/reel/DPwOz2kkqwN/"
+       },
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Internet today is filled with a lot of noise in the name of Psychology. Many people are labelling their opinions as psychology just to sound credible. A lot of ",
+        "likes": 0,
+        "ratio": 0.43,
+        "url": "https://www.instagram.com/reel/DTpw8GqDERq/"
+       }
+      ]
+     },
+     {
+      "topic": "1000 मनोविज्ञान तथ्यों pdf",
+      "pillar": "psychology",
+      "matchingPosts": 4,
+      "outlierPosts": 0,
+      "score": 0,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Once you start looking at Astrology with only slight scepticism and an open mind, you’ll find how shallow and random astrological predictions are. We don’t fall",
+        "likes": 0,
+        "ratio": 0.52,
+        "url": "https://www.instagram.com/reel/DPwOz2kkqwN/"
+       },
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Internet today is filled with a lot of noise in the name of Psychology. Many people are labelling their opinions as psychology just to sound credible. A lot of ",
+        "likes": 0,
+        "ratio": 0.43,
+        "url": "https://www.instagram.com/reel/DTpw8GqDERq/"
+       }
+      ]
+     },
+     {
+      "topic": "महिला मनोविज्ञान तथ्य",
+      "pillar": "psychology",
+      "matchingPosts": 4,
+      "outlierPosts": 0,
+      "score": 0,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Once you start looking at Astrology with only slight scepticism and an open mind, you’ll find how shallow and random astrological predictions are. We don’t fall",
+        "likes": 0,
+        "ratio": 0.52,
+        "url": "https://www.instagram.com/reel/DPwOz2kkqwN/"
+       },
+       {
+        "handle": "thepsychologyguy",
+        "caption": "Internet today is filled with a lot of noise in the name of Psychology. Many people are labelling their opinions as psychology just to sound credible. A lot of ",
+        "likes": 0,
+        "ratio": 0.43,
+        "url": "https://www.instagram.com/reel/DTpw8GqDERq/"
+       }
+      ]
+     }
+    ],
+    "facebook": [
+     {
+      "topic": "human behavior psychology hindi",
+      "pillar": "psychology",
+      "score": 0.868,
+      "basis": "proxy: YouTube long 1.00, Shorts 1.00, Instagram 0.34",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "व्यवहार मनोविज्ञान",
+      "pillar": "psychology",
+      "score": 0.746,
+      "basis": "proxy: YouTube long 0.94, Shorts 0.85, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "महिला मनोविज्ञान तथ्य",
+      "pillar": "psychology",
+      "score": 0.677,
+      "basis": "proxy: YouTube long 0.85, Shorts 0.74, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "रिश्तों का मनोविज्ञान",
+      "pillar": "psychology",
+      "score": 0.601,
+      "basis": "proxy: YouTube long 0.73, Shorts 0.68, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "love मनोविज्ञान तथ्यों",
+      "pillar": "psychology",
+      "score": 0.401,
+      "basis": "proxy: YouTube long 0.00, Shorts 0.67, Instagram 1.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "reel + carousel"
+     },
+     {
+      "topic": "psychology facts hindi",
+      "pillar": "psychology",
+      "score": 0.24,
+      "basis": "proxy: YouTube long 0.00, Shorts 0.93, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "reel + carousel"
+     },
+     {
+      "topic": "mind psychology facts",
+      "pillar": "psychology",
+      "score": 0.239,
+      "basis": "proxy: YouTube long 0.00, Shorts 0.92, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "reel + carousel"
+     },
+     {
+      "topic": "मनोविज्ञान तथ्य",
+      "pillar": "psychology",
+      "score": 0.2,
+      "basis": "proxy: YouTube long 0.00, Shorts 0.66, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "reel + carousel"
+     },
+     {
+      "topic": "मनोविज्ञान तथ्यों",
+      "pillar": "psychology",
+      "score": 0.185,
+      "basis": "proxy: YouTube long 0.00, Shorts 0.57, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "reel + carousel"
+     },
+     {
+      "topic": "1000 मनोविज्ञान तथ्यों pdf",
+      "pillar": "psychology",
+      "score": 0.1,
+      "basis": "proxy: YouTube long 0.00, Shorts 0.00, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     }
+    ]
+   },
+   "festival_plan": [],
+   "reddit": null
+  },
+  "dark-psychology": {
+   "label": "Dark psychology (manipulation awareness, persuasion, self-protection)",
+   "queries": [
+    "डार्क साइकोलॉजी",
+    "मैनिपुलेशन ट्रिक्स",
+    "दिमागी हेरफेर",
+    "dark psychology facts hindi",
+    "manipulation tactics hindi",
+    "gaslighting kya hota hai",
+    "डार्क साइकोलॉजी pdf",
+    "डार्क साइकोलॉजी क्या है",
+    "डार्क साइकोलॉजी बुक",
+    "डार्क साइकोलॉजी बुक इन हिंदी"
+   ],
+   "source": {
+    "youtube": "outliers-kathaaya-dark-psychology-2027-01-2026-12-21.json",
+    "quotaUnits": 1203,
+    "instagramHandles": 1
+   },
+   "platforms": {
+    "youtube_long": [
+     {
+      "topic": "डार्क साइकोलॉजी क्या है",
+      "pillar": "dark-psychology",
+      "n": 3,
+      "medViewsPerDay": 15406,
+      "medViewsPerSub": 26.82,
+      "share100k": 1,
+      "share1M": 0.33,
+      "score": 2.483,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "The Dark Psychology of Super Rich People",
+        "url": "https://youtu.be/lrPVedqDA-U",
+        "views": 1548798,
+        "subs": 26400,
+        "viewsPerSub": 58.7,
+        "channel": "how really?"
+       },
+       {
+        "title": "डार्क साइकोलॉजी: इन 7 जगहों पर बुलाने पर भी मत जाना कंगाल हो जाओगे 🔥 || Chanakya || 48 La",
+        "url": "https://youtu.be/GHyS7mYPPuE",
+        "views": 887844,
+        "subs": 33100,
+        "viewsPerSub": 26.8,
+        "channel": "Comeback"
+       },
+       {
+        "title": "How Can A Person Build An Extremely Powerful Aura: 12 Smart Dark Psychology Tricks",
+        "url": "https://youtu.be/uFmyBvkkVRs",
+        "views": 952497,
+        "subs": 141000,
+        "viewsPerSub": 6.8,
+        "channel": "World of Wisdom"
+       }
+      ]
+     },
+     {
+      "topic": "डार्क साइकोलॉजी बुक इन हिंदी",
+      "pillar": "dark-psychology",
+      "n": 3,
+      "medViewsPerDay": 3029,
+      "medViewsPerSub": 0.69,
+      "share100k": 1,
+      "share1M": 0.33,
+      "score": 1.886,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "लोगों को पढ़ना सीखो | Machiavelli Mindset Book Summary in Hindi | Dark Psychology & Human ",
+        "url": "https://youtu.be/QfoiYjUQhj8",
+        "views": 272824,
+        "subs": 8280,
+        "viewsPerSub": 33,
+        "channel": "Awaaz Mein Kitaab"
+       },
+       {
+        "title": "The Dark Psychology of Wealth: How The System Steals Your Money",
+        "url": "https://youtu.be/ltwNzwy5Ghk",
+        "views": 1770463,
+        "subs": 2570000,
+        "viewsPerSub": 0.7,
+        "channel": "Rishabh Bidhuri"
+       },
+       {
+        "title": "Robert Greene के 5 खतरनाक PSYCHOLOGY Laws जो आपको आज ही पता होने चाहिए",
+        "url": "https://youtu.be/ycU_BpdwV7k",
+        "views": 250607,
+        "subs": 429000,
+        "viewsPerSub": 0.6,
+        "channel": "Book Tuber Hindi"
+       }
+      ]
+     },
+     {
+      "topic": "मैनिपुलेशन ट्रिक्स",
+      "pillar": "dark-psychology",
+      "n": 4,
+      "medViewsPerDay": 3907,
+      "medViewsPerSub": 1.55,
+      "share100k": 1,
+      "share1M": 0,
+      "score": 1.877,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "3 Powerful Psychology Tricks to Influence Anyone 💀 | The Art of Manipulation",
+        "url": "https://youtu.be/zR0CU6hsGFo",
+        "views": 221181,
+        "subs": 20000,
+        "viewsPerSub": 11.1,
+        "channel": "Kodxod"
+       },
+       {
+        "title": "Lord Krishna’s 5 Dark Manipulation Strategies ",
+        "url": "https://youtu.be/i8GyCqMfjaU",
+        "views": 443174,
+        "subs": 176000,
+        "viewsPerSub": 2.5,
+        "channel": "Chad Sensei"
+       },
+       {
+        "title": "GABBY EXPOSES MTHO'S TOXICITY & MANIPULATION TRICKS",
+        "url": "https://youtu.be/j7DmhBSWHkc",
+        "views": 419198,
+        "subs": 724000,
+        "viewsPerSub": 0.6,
+        "channel": "Open Chats Podcast"
+       }
+      ]
+     },
+     {
+      "topic": "manipulation tactics hindi",
+      "pillar": "dark-psychology",
+      "n": 9,
+      "medViewsPerDay": 1716,
+      "medViewsPerSub": 1.01,
+      "share100k": 0.67,
+      "share1M": 0,
+      "score": 1.678,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Lord Krishna's 7 dark manipulation techniques | Dark manipulation ",
+        "url": "https://youtu.be/FfRC-s3ODrk",
+        "views": 169514,
+        "subs": 878,
+        "viewsPerSub": 193.1,
+        "channel": "Samajhdaar"
+       },
+       {
+        "title": "Krishna vs Shakuni: The Real Difference Between Intelligence and Manipulation",
+        "url": "https://youtu.be/LAHSdZrp1J0",
+        "views": 150853,
+        "subs": 18100,
+        "viewsPerSub": 8.3,
+        "channel": "Divya Myths"
+       },
+       {
+        "title": "Lord Krishna’s 5 Dark Manipulation Strategies ",
+        "url": "https://youtu.be/i8GyCqMfjaU",
+        "views": 443174,
+        "subs": 176000,
+        "viewsPerSub": 2.5,
+        "channel": "Chad Sensei"
+       }
+      ]
+     },
+     {
+      "topic": "gaslighting kya hota hai",
+      "pillar": "dark-psychology",
+      "n": 4,
+      "medViewsPerDay": 55,
+      "medViewsPerSub": 0.35,
+      "share100k": 0,
+      "share1M": 0,
+      "score": 0.899,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Love Bombing, Gaslighting & Mind Games: The Truth About Modern Relationships",
+        "url": "https://youtu.be/W03UJkZMIGo",
+        "views": 46978,
+        "subs": 5130,
+        "viewsPerSub": 9.2,
+        "channel": "Gandhi Talks"
+       }
+      ]
+     },
+     {
+      "topic": "डार्क साइकोलॉजी pdf",
+      "pillar": "dark-psychology",
+      "n": 3,
+      "medViewsPerDay": 6,
+      "medViewsPerSub": 0.56,
+      "share100k": 0,
+      "share1M": 0,
+      "score": 0.461,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": []
+     }
+    ],
+    "youtube_short": [
+     {
+      "topic": "डार्क साइकोलॉजी",
+      "pillar": "dark-psychology",
+      "n": 5,
+      "medViewsPerDay": 24492,
+      "medViewsPerSub": 55.2,
+      "share100k": 1,
+      "share1M": 0.6,
+      "score": 2.724,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "Class Mein Sabse Powerful Aura Banane Ke 3 Rules #shorts #shortsfeed",
+        "url": "https://youtu.be/5F7u4L9twDg",
+        "views": 1291104,
+        "subs": 4650,
+        "viewsPerSub": 277.7,
+        "channel": "Darkness GenZ"
+       },
+       {
+        "title": "Pick a Sword & Discover Your Dark Ego Secret 🗡️ #shorts #darkpsychology",
+        "url": "https://youtu.be/auzSLFbtWUU",
+        "views": 3003568,
+        "subs": 27300,
+        "viewsPerSub": 110,
+        "channel": "Dmg Factor's"
+       },
+       {
+        "title": "5 Things You Should Never Do in Public | Machiavelli #shorts #power",
+        "url": "https://youtu.be/3dBpWY4meFE",
+        "views": 1120480,
+        "subs": 20300,
+        "viewsPerSub": 55.2,
+        "channel": "Dark Psychology Coded"
+       }
+      ]
+     },
+     {
+      "topic": "मैनिपुलेशन ट्रिक्स",
+      "pillar": "dark-psychology",
+      "n": 4,
+      "medViewsPerDay": 3579,
+      "medViewsPerSub": 5.98,
+      "share100k": 1,
+      "share1M": 0,
+      "score": 1.946,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "You Should Master Mittens Manipulation...",
+        "url": "https://youtu.be/iQXUCY7BdhM",
+        "views": 300412,
+        "subs": 6360,
+        "viewsPerSub": 47.2,
+        "channel": "透明な答えのみ"
+       },
+       {
+        "title": "No. 1 manipulation trick playboys use: Weaponized Vulnerability.",
+        "url": "https://youtu.be/VImfPb16igI",
+        "views": 475709,
+        "subs": 44700,
+        "viewsPerSub": 10.6,
+        "channel": "Aman Puri"
+       },
+       {
+        "title": "5 Dangerous Mind Control Tricks (Use Caution)",
+        "url": "https://youtu.be/1E5CWNCccy8",
+        "views": 328050,
+        "subs": 249000,
+        "viewsPerSub": 1.3,
+        "channel": "MindZenX"
+       }
+      ]
+     },
+     {
+      "topic": "डार्क साइकोलॉजी क्या है",
+      "pillar": "dark-psychology",
+      "n": 7,
+      "medViewsPerDay": 4864,
+      "medViewsPerSub": 1.75,
+      "share100k": 1,
+      "share1M": 0,
+      "score": 1.931,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "नाम के पहले अक्षर का सबसे खतरनाक डार्क सच! 🤯🧠 (Name Dark Psychology) #shorts #psychology",
+        "url": "https://youtu.be/62QELYzcRQQ",
+        "views": 599332,
+        "subs": 3190,
+        "viewsPerSub": 187.9,
+        "channel": "mind decord"
+       },
+       {
+        "title": "3 Reverse Psychology Tricks 🧠 | बिना चिल्लाए बहस कैसे जीतें? | Dark Psychology #shorts #p",
+        "url": "https://youtu.be/L08kGJUng1k",
+        "views": 753599,
+        "subs": 16900,
+        "viewsPerSub": 44.6,
+        "channel": "Thought Hack"
+       },
+       {
+        "title": "Dark Psychology Chapter-2: Track The Orange Ball 🟠⚡ #Shorts #RealNoExcuse",
+        "url": "https://youtu.be/_7wt8HEenMs",
+        "views": 378970,
+        "subs": 148000,
+        "viewsPerSub": 2.6,
+        "channel": "Real No Excuse"
+       }
+      ]
+     },
+     {
+      "topic": "डार्क साइकोलॉजी बुक",
+      "pillar": "dark-psychology",
+      "n": 5,
+      "medViewsPerDay": 4719,
+      "medViewsPerSub": 1.23,
+      "share100k": 1,
+      "share1M": 0,
+      "score": 1.907,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "3 Books That Make You Uncontrollable 🔥",
+        "url": "https://youtu.be/hy6BeOHYpQ4",
+        "views": 158200,
+        "subs": 12800,
+        "viewsPerSub": 12.4,
+        "channel": "Zenshi Psyche"
+       },
+       {
+        "title": "How To Read People. 🧠👀",
+        "url": "https://youtu.be/7hbnMu6wcJM",
+        "views": 484973,
+        "subs": 159000,
+        "viewsPerSub": 3,
+        "channel": "MindTheory "
+       },
+       {
+        "title": "4 Dark Rules Most People Never Understand 💀 #humanbehavior",
+        "url": "https://youtu.be/UPHfWmalrQ0",
+        "views": 305505,
+        "subs": 249000,
+        "viewsPerSub": 1.2,
+        "channel": "MindZenX"
+       }
+      ]
+     },
+     {
+      "topic": "डार्क साइकोलॉजी बुक इन हिंदी",
+      "pillar": "dark-psychology",
+      "n": 3,
+      "medViewsPerDay": 4719,
+      "medViewsPerSub": 0.98,
+      "share100k": 1,
+      "share1M": 0,
+      "score": 1.896,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "4 Dark Rules Most People Never Understand 💀 #humanbehavior",
+        "url": "https://youtu.be/UPHfWmalrQ0",
+        "views": 305505,
+        "subs": 249000,
+        "viewsPerSub": 1.2,
+        "channel": "MindZenX"
+       },
+       {
+        "title": "Dark Psychology Secrets To Read Anyone Instantly 🧠👁️ #viral",
+        "url": "https://youtu.be/XhtF6fHzkRo",
+        "views": 202700,
+        "subs": 206000,
+        "viewsPerSub": 1,
+        "channel": "Phyco Talks "
+       },
+       {
+        "title": "3 Secrets pf Dark Psychology For Your Personality",
+        "url": "https://youtu.be/XQaYRGT2dzE",
+        "views": 504639,
+        "subs": 4870000,
+        "viewsPerSub": 0.1,
+        "channel": "Avinash Kumar"
+       }
+      ]
+     },
+     {
+      "topic": "dark psychology facts hindi",
+      "pillar": "dark-psychology",
+      "n": 3,
+      "medViewsPerDay": 4719,
+      "medViewsPerSub": 0.77,
+      "share100k": 1,
+      "share1M": 0,
+      "score": 1.887,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "3 Psychology Signs You Should Never Ignore 👀 | Psychology Facts #Shorts #Psychology",
+        "url": "https://youtu.be/c1niHqhonFo",
+        "views": 432645,
+        "subs": 247000,
+        "viewsPerSub": 1.8,
+        "channel": "MindHacker_X"
+       },
+       {
+        "title": "Dark Psychology Tips🗿",
+        "url": "https://youtu.be/Y7XhVBVOaQI",
+        "views": 767526,
+        "subs": 991000,
+        "viewsPerSub": 0.8,
+        "channel": "Hemu Fos"
+       },
+       {
+        "title": "3 Secrets pf Dark Psychology For Your Personality",
+        "url": "https://youtu.be/XQaYRGT2dzE",
+        "views": 504639,
+        "subs": 4870000,
+        "viewsPerSub": 0.1,
+        "channel": "Avinash Kumar"
+       }
+      ]
+     },
+     {
+      "topic": "manipulation tactics hindi",
+      "pillar": "dark-psychology",
+      "n": 4,
+      "medViewsPerDay": 2845,
+      "medViewsPerSub": 0.75,
+      "share100k": 0.75,
+      "share1M": 0,
+      "score": 1.776,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "5 Dangerous Mind Control Tricks (Use Caution)",
+        "url": "https://youtu.be/1E5CWNCccy8",
+        "views": 328050,
+        "subs": 249000,
+        "viewsPerSub": 1.3,
+        "channel": "MindZenX"
+       },
+       {
+        "title": "4 Dark Rules Most People Never Understand 💀 #humanbehavior",
+        "url": "https://youtu.be/UPHfWmalrQ0",
+        "views": 305505,
+        "subs": 249000,
+        "viewsPerSub": 1.2,
+        "channel": "MindZenX"
+       },
+       {
+        "title": "When Two Manipulators Collide Who Loses? #DarkPsychology #Manipulation",
+        "url": "https://youtu.be/wzKGWjCef54",
+        "views": 67082,
+        "subs": 249000,
+        "viewsPerSub": 0.3,
+        "channel": "MindZenX"
+       }
+      ]
+     },
+     {
+      "topic": "gaslighting kya hota hai",
+      "pillar": "dark-psychology",
+      "n": 8,
+      "medViewsPerDay": 700,
+      "medViewsPerSub": 1.29,
+      "share100k": 0.13,
+      "share1M": 0,
+      "score": 1.495,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "पहले प्यार की बमबारी, फिर Gaslighting — Narcissist ऐसे तोड़ता है | Dr. Vikas Divyakirti #n",
+        "url": "https://youtu.be/B5GzP6DQLQQ",
+        "views": 386393,
+        "subs": 61900,
+        "viewsPerSub": 6.2,
+        "channel": "Gyaan Wala Twist"
+       },
+       {
+        "title": "Toxic Logon Ki Ye Game Samajh Lo 🧠🔥 | Gaslighting Explained #shorts #motivation #psychol",
+        "url": "https://youtu.be/H4j5HryHnp8",
+        "views": 84676,
+        "subs": 121000,
+        "viewsPerSub": 0.7,
+        "channel": "Rคhul ຮคᎥnᎥ"
+       }
+      ]
+     },
+     {
+      "topic": "डार्क साइकोलॉजी pdf",
+      "pillar": "dark-psychology",
+      "n": 10,
+      "medViewsPerDay": 176,
+      "medViewsPerSub": 0.46,
+      "share100k": 0.1,
+      "share1M": 0,
+      "score": 1.157,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "6 Books So No One Can Control You (Dark Psychology) #shorts",
+        "url": "https://youtu.be/4crTyYkeS68",
+        "views": 46564,
+        "subs": 924,
+        "viewsPerSub": 50.4,
+        "channel": "Drag  Psychology"
+       },
+       {
+        "title": "5 Dark Psychology Tricks People Use to Control You",
+        "url": "https://youtu.be/r2MJEFKRWuY",
+        "views": 38609,
+        "subs": 4940,
+        "viewsPerSub": 7.8,
+        "channel": "PsycheThrive"
+       },
+       {
+        "title": "4 Dark Psychology Tricks People Use to Manipulate You 🖤 #darkpsychology #manipulation #po",
+        "url": "https://youtu.be/Sk8AMWdNGVo",
+        "views": 32699,
+        "subs": 107000,
+        "viewsPerSub": 0.3,
+        "channel": "PsychCode X"
+       }
+      ]
+     },
+     {
+      "topic": "दिमागी हेरफेर",
+      "pillar": "dark-psychology",
+      "n": 4,
+      "medViewsPerDay": 54,
+      "medViewsPerSub": 2.35,
+      "share100k": 0,
+      "share1M": 0,
+      "score": 0.973,
+      "trending": false,
+      "event": null,
+      "publishBy": null,
+      "examples": [
+       {
+        "title": "MIND MANIPULATION!!! 🧠 JOIN THE DISCORD (LINK IN BIO)!!!! 😈",
+        "url": "https://youtu.be/FJUnxcTZ540",
+        "views": 72312,
+        "subs": 15700,
+        "viewsPerSub": 4.6,
+        "channel": "Vicisity"
+       }
+      ]
+     }
+    ],
+    "instagram": [],
+    "facebook": [
+     {
+      "topic": "डार्क साइकोलॉजी क्या है",
+      "pillar": "dark-psychology",
+      "score": 0.756,
+      "basis": "proxy: YouTube long 1.00, Shorts 0.71, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "मैनिपुलेशन ट्रिक्स",
+      "pillar": "dark-psychology",
+      "score": 0.623,
+      "basis": "proxy: YouTube long 0.76, Shorts 0.71, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "डार्क साइकोलॉजी बुक इन हिंदी",
+      "pillar": "dark-psychology",
+      "score": 0.622,
+      "basis": "proxy: YouTube long 0.76, Shorts 0.70, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "manipulation tactics hindi",
+      "pillar": "dark-psychology",
+      "score": 0.569,
+      "basis": "proxy: YouTube long 0.68, Shorts 0.65, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "fb_long / reel"
+     },
+     {
+      "topic": "gaslighting kya hota hai",
+      "pillar": "dark-psychology",
+      "score": 0.381,
+      "basis": "proxy: YouTube long 0.36, Shorts 0.55, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "reel + carousel"
+     },
+     {
+      "topic": "डार्क साइकोलॉजी pdf",
+      "pillar": "dark-psychology",
+      "score": 0.266,
+      "basis": "proxy: YouTube long 0.19, Shorts 0.42, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "reel + carousel"
+     },
+     {
+      "topic": "डार्क साइकोलॉजी",
+      "pillar": "dark-psychology",
+      "score": 0.25,
+      "basis": "proxy: YouTube long 0.00, Shorts 1.00, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "reel + carousel"
+     },
+     {
+      "topic": "डार्क साइकोलॉजी बुक",
+      "pillar": "dark-psychology",
+      "score": 0.205,
+      "basis": "proxy: YouTube long 0.00, Shorts 0.70, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "reel + carousel"
+     },
+     {
+      "topic": "dark psychology facts hindi",
+      "pillar": "dark-psychology",
+      "score": 0.204,
+      "basis": "proxy: YouTube long 0.00, Shorts 0.69, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "reel + carousel"
+     },
+     {
+      "topic": "दिमागी हेरफेर",
+      "pillar": "dark-psychology",
+      "score": 0.154,
+      "basis": "proxy: YouTube long 0.00, Shorts 0.36, Instagram 0.00",
+      "event": null,
+      "publishBy": null,
+      "suggestedFormat": "reel + carousel"
+     }
+    ]
+   },
+   "festival_plan": [],
+   "reddit": null
+  }
+ },
+ "brand_overview": [
+  {
+   "topic": "शनि देव कथा",
+   "pillar": "mythology-india",
+   "n": 7,
+   "medViewsPerDay": 72058,
+   "medViewsPerSub": 56.29,
+   "share100k": 1,
+   "share1M": 1,
+   "score": 4.313,
+   "trending": false,
+   "event": {
+    "id": "shani-2026-12-26",
+    "name": "Saturday (Shani-vaar)",
+    "date": "2026-12-26",
+    "uncertainDays": 0,
+    "publishBy": "2026-12-21"
+   },
+   "publishBy": "2026-12-21",
+   "examples": [
+    {
+     "title": "जब शनिदेव को बैठना पड़ा बाल हनुमान की पूँछ पर!😱 हैरान कर देने वाली कथा #shorts",
+     "url": "https://youtu.be/QTHkb9KgIXo",
+     "views": 9824015,
+     "subs": 41900,
+     "viewsPerSub": 234.5,
+     "channel": "Atharv Animations - chalo chalo maja Kare "
+    },
+    {
+     "title": "Rishi ke tap se bhasm hone lage shanidev #shorts",
+     "url": "https://youtu.be/6DoQFFIC_qE",
+     "views": 1856292,
+     "subs": 25500,
+     "viewsPerSub": 72.8,
+     "channel": "Epic Tales India"
+    },
+    {
+     "title": "Shani Dev Ki Drishti | Episode 02 |  Mahaveer Hanuman Ki Taakat |  Lanka Dahan | Shani Dev",
+     "url": "https://youtu.be/I9e724N-8H0",
+     "views": 3414206,
+     "subs": 49000,
+     "viewsPerSub": 69.7,
+     "channel": "InstaBhakti TV"
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "दत्तात्रेय कथा",
+   "pillar": "mythology-india",
+   "n": 4,
+   "medViewsPerDay": 32399,
+   "medViewsPerSub": 63.69,
+   "share100k": 1,
+   "share1M": 0,
+   "score": 3.664,
+   "trending": false,
+   "event": {
+    "id": "dattatreya",
+    "name": "Dattatreya Jayanti",
+    "date": "2026-12-23",
+    "uncertainDays": 1,
+    "publishBy": "2026-12-18"
+   },
+   "publishBy": "2026-12-18",
+   "examples": [
+    {
+     "title": "काशी में गंगा उल्टी क्यों बहती हैं? 😮 | भगवान दत्तात्रेय की कथा #Shorts",
+     "url": "https://youtu.be/Wfz0LQPEd_I",
+     "views": 448532,
+     "subs": 4130,
+     "viewsPerSub": 108.6,
+     "channel": "OMGUNJ.1998"
+    },
+    {
+     "title": "दत्तगुरू रात्री विश्रांतीसाठी माहूरलाच का येतात? | माहूरगडाचे रहस्य!",
+     "url": "https://youtu.be/3N_dU61e9PY",
+     "views": 789534,
+     "subs": 7800,
+     "viewsPerSub": 101.2,
+     "channel": "कथा आणि प्रथा"
+    },
+    {
+     "title": "आंध्रप्रदेशातील पिठापूर आणि महाराष्ट्राचा 'हा' अद्भुत दत्त संबंध! | Sripad vallabha #incre",
+     "url": "https://youtu.be/uMOzqick6Lo",
+     "views": 337290,
+     "subs": 12900,
+     "viewsPerSub": 26.1,
+     "channel": "Save Maharashtra "
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "रामायण कथा",
+   "pillar": "mythology-india",
+   "n": 10,
+   "medViewsPerDay": 301187,
+   "medViewsPerSub": 160.88,
+   "share100k": 1,
+   "share1M": 1,
+   "score": 3.481,
+   "trending": false,
+   "event": null,
+   "publishBy": null,
+   "examples": [
+    {
+     "title": "Ramayana: Jai Jai Ram (Song) | Namit M, Nitesh T | Ranbir, Yash | AR Rahman, Shreya, Ariji",
+     "url": "https://youtu.be/qydtcMKGVRA",
+     "views": 10601299,
+     "subs": 13000,
+     "viewsPerSub": 815.5,
+     "channel": "VATS STUDIOS"
+    },
+    {
+     "title": "हनुमान जी का पुत्र कौन था? 😱 मकरध्वज की रहस्यमयी जन्म कथा | Hanuman Makardhwaj Story",
+     "url": "https://youtu.be/FwWSnf-RtxQ",
+     "views": 8751762,
+     "subs": 23000,
+     "viewsPerSub": 380.5,
+     "channel": "YamlokKing"
+    },
+    {
+     "title": "Sita Haran: What Does Valmiki Actually Say? #SitaHaran #ValmikiRamayana #Ramayana #Ravana ",
+     "url": "https://youtu.be/riwIuXO6gYw",
+     "views": 7224627,
+     "subs": 27800,
+     "viewsPerSub": 259.9,
+     "channel": "Think Again"
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "सूर्य कर्ण कथा",
+   "pillar": "mythology-india",
+   "n": 6,
+   "medViewsPerDay": 38932,
+   "medViewsPerSub": 5.7,
+   "share100k": 1,
+   "share1M": 0.5,
+   "score": 3.393,
+   "trending": false,
+   "event": {
+    "id": "makar-sankranti",
+    "name": "Makar Sankranti",
+    "date": "2027-01-14",
+    "uncertainDays": 1,
+    "publishBy": "2027-01-02"
+   },
+   "publishBy": "2027-01-02",
+   "examples": [
+    {
+     "title": "महाभारत: जब कर्ण ने हनुमान जी से पूछा रथ पर बैठने का कारण! कर्ण और हनुमान संवाद । fakt bho",
+     "url": "https://youtu.be/dyhFNmKTTJM",
+     "views": 1901188,
+     "subs": 106000,
+     "viewsPerSub": 17.9,
+     "channel": "FaKT BHOLENATH"
+    },
+    {
+     "title": "महाभारत : चीरहरण के बाद द्रोपदी आधी रात को कर्ण से मिलने क्यों गई | महाभारत की गाथा | FaKT",
+     "url": "https://youtu.be/tzBvDrqLGDw",
+     "views": 2707164,
+     "subs": 314000,
+     "viewsPerSub": 8.6,
+     "channel": "FAKT SANATAN"
+    },
+    {
+     "title": "\"मुझे नदी में क्यों बहा दिया\" कर्ण ने कुंती से पूछा! कुंती का जवाब सुन कर्ण रो पड़ा। samvad",
+     "url": "https://youtu.be/W3crV6Ui27A",
+     "views": 159545,
+     "subs": 27300,
+     "viewsPerSub": 5.8,
+     "channel": "FaKT HANUMAN"
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "एकादशी की कहानी",
+   "pillar": "mythology-india",
+   "n": 10,
+   "medViewsPerDay": 40597,
+   "medViewsPerSub": 0.9,
+   "share100k": 1,
+   "share1M": 0.7,
+   "score": 3.341,
+   "trending": false,
+   "event": {
+    "id": "ekadashi-2027-01-03",
+    "name": "Krishna Ekadashi",
+    "date": "2027-01-03",
+    "uncertainDays": 0,
+    "publishBy": "2026-12-22"
+   },
+   "publishBy": "2026-12-22",
+   "examples": [
+    {
+     "title": "😱 अढ़ैया ने तान दिया धनुष! फिर भगवान श्रीराम के सामने हुआ चमत्कार | एकादशी की कथा",
+     "url": "https://youtu.be/AOJbL1Fpw-M",
+     "views": 3871450,
+     "subs": 9800,
+     "viewsPerSub": 395.1,
+     "channel": "Shikha Stories"
+    },
+    {
+     "title": "भक्त अढ़ैया की पुकार पर स्वयं प्रकट हुए श्री राम और महादेव जी! 🙏 | Moral Stories | 3D Ani",
+     "url": "https://youtu.be/2taoIl3803A",
+     "views": 9687148,
+     "subs": 41500,
+     "viewsPerSub": 233.4,
+     "channel": "Yugyodha Bhakti Stories"
+    },
+    {
+     "title": "Devuthani Ekadashi Vrat katha ~ देवउठनी एकादशी की कहानी ~ पूजा विधि नियम 2026 ~ पूर्ण व्रत",
+     "url": "https://youtu.be/ps6QUVyQdN0",
+     "views": 1443449,
+     "subs": 21200,
+     "viewsPerSub": 68.1,
+     "channel": "FaKT Pauranik Katha"
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "अमावस्या कथा",
+   "pillar": "mythology-india",
+   "n": 4,
+   "medViewsPerDay": 26788,
+   "medViewsPerSub": 5.4,
+   "share100k": 1,
+   "share1M": 0.5,
+   "score": 3.283,
+   "trending": false,
+   "event": {
+    "id": "amavasya-2027-01-07",
+    "name": "Amavasya (No Moon)",
+    "date": "2027-01-07",
+    "uncertainDays": 0,
+    "publishBy": "2026-12-26"
+   },
+   "publishBy": "2026-12-26",
+   "examples": [
+    {
+     "title": "दिवाली की रात माँ लक्ष्मी ने किसकी परीक्षा ली? | पौराणिक कहानी",
+     "url": "https://youtu.be/EtWL7zp51SU",
+     "views": 840920,
+     "subs": 4960,
+     "viewsPerSub": 169.5,
+     "channel": "Story by Aradhya "
+    },
+    {
+     "title": "दीपालवी कथा। दिवाली की रात माता लक्ष्मी और दरिद्रता की परीक्षा! mata laxmi",
+     "url": "https://youtu.be/6hQ5d1wLKEY",
+     "views": 8736994,
+     "subs": 996000,
+     "viewsPerSub": 8.8,
+     "channel": "⑱ƥѱȓãήȃ$"
+    },
+    {
+     "title": "आखिर क्यों महादेव और माँ पार्वती ने बचाई इस गरीब बहन की सूनी गोद? 😱🔱 | Amavasya Pournima",
+     "url": "https://youtu.be/K_F3XNQCf64",
+     "views": 2030510,
+     "subs": 996000,
+     "viewsPerSub": 2,
+     "channel": "⑱ƥѱȓãήȃ$"
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "शिव पूजा कथा",
+   "pillar": "mythology-india",
+   "n": 12,
+   "medViewsPerDay": 26472,
+   "medViewsPerSub": 1.31,
+   "share100k": 1,
+   "share1M": 0.75,
+   "score": 3.262,
+   "trending": false,
+   "event": {
+    "id": "masik-shivratri-2027-01-06",
+    "name": "Masik Shivratri",
+    "date": "2027-01-06",
+    "uncertainDays": 0,
+    "publishBy": "2026-12-25"
+   },
+   "publishBy": "2026-12-25",
+   "examples": [
+    {
+     "title": "करवा चौथ व्रत कथा 2026  | Karwa Chauth Katha | करवा चौथ की कहानी",
+     "url": "https://youtu.be/J2awtJqsbII",
+     "views": 1506047,
+     "subs": 38100,
+     "viewsPerSub": 39.5,
+     "channel": "OmKiran Bhakti"
+    },
+    {
+     "title": "LIVE🔴 21 दिसम्बर | श्री शिव महापुराण कथा | पंडित प्रदीप मिश्रा जी | गोरखपुर , उत्तरप्रदेश",
+     "url": "https://youtu.be/FBEs1Vy7Erc",
+     "views": 1272363,
+     "subs": 36800,
+     "viewsPerSub": 34.6,
+     "channel": "PRADEEP MISHRA LIVE"
+    },
+    {
+     "title": "🔴 Live | शिव महापुराण कथा | प्रदीप मिश्रा सीहोर वाले | Shiv Mahapuran Katha | Pradeep Mis",
+     "url": "https://youtu.be/4EMOuwB4GyQ",
+     "views": 921687,
+     "subs": 41000,
+     "viewsPerSub": 22.5,
+     "channel": "प्रदीप मिश्रा live"
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "एकादशी व्रत कथा",
+   "pillar": "mythology-india",
+   "n": 9,
+   "medViewsPerDay": 37097,
+   "medViewsPerSub": 0.59,
+   "share100k": 1,
+   "share1M": 0.56,
+   "score": 3.239,
+   "trending": false,
+   "event": {
+    "id": "ekadashi-2027-01-03",
+    "name": "Krishna Ekadashi",
+    "date": "2027-01-03",
+    "uncertainDays": 0,
+    "publishBy": "2026-12-22"
+   },
+   "publishBy": "2026-12-22",
+   "examples": [
+    {
+     "title": "Devuthani Ekadashi Vrat katha ~ देवउठनी एकादशी की कहानी ~ पूजा विधि नियम 2026 ~ पूर्ण व्रत",
+     "url": "https://youtu.be/ps6QUVyQdN0",
+     "views": 1443449,
+     "subs": 21200,
+     "viewsPerSub": 68.1,
+     "channel": "FaKT Pauranik Katha"
+    },
+    {
+     "title": "इंदिरा एकादशी व्रत कथा | पितरों की मुक्ति के लिए जरूर सुनें  🙏 #इंदिराएकादशी #व्रतकथा #bh",
+     "url": "https://youtu.be/Dj6PE9pFAKo",
+     "views": 478002,
+     "subs": 16700,
+     "viewsPerSub": 28.6,
+     "channel": "har sam katha "
+    },
+    {
+     "title": "देवउठनी एकादशी की पावन कथा | Devuthani Ekadashi Katha | भगवान विष्णु के जागने की कथा",
+     "url": "https://youtu.be/_LGXoku9q18",
+     "views": 561748,
+     "subs": 54800,
+     "viewsPerSub": 10.3,
+     "channel": "katha darpan "
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "शिव पुराण कथा",
+   "pillar": "mythology-india",
+   "n": 8,
+   "medViewsPerDay": 95964,
+   "medViewsPerSub": 135.36,
+   "share100k": 1,
+   "share1M": 1,
+   "score": 3.218,
+   "trending": false,
+   "event": null,
+   "publishBy": null,
+   "examples": [
+    {
+     "title": "मृत्यु के बाद आत्मा के साथ क्या होता है? गरुड़ पुराण का रहस्यमयी वर्णन 😱 | Garuda Purana",
+     "url": "https://youtu.be/_Rba-ITDUbo",
+     "views": 5602284,
+     "subs": 14500,
+     "viewsPerSub": 386.4,
+     "channel": "Sanatan love"
+    },
+    {
+     "title": "महादेव ने केवल 5 वर्ष की आयु दी 😱 फिर कैसे दीर्घायु हुए मार्कंडेय ऋषि? | Indresh Ji Mahar",
+     "url": "https://youtu.be/H4BnmAE8-jw",
+     "views": 1915546,
+     "subs": 7980,
+     "viewsPerSub": 240,
+     "channel": "Divine Bhakti vibes"
+    },
+    {
+     "title": "शिव मंदिर के बाहर हमेशा 'नंदी' क्यों बैठे होते हैं? 🐂। नंदी के कान में मन्नत मांगने का रह",
+     "url": "https://youtu.be/dXu-OJt88AY",
+     "views": 3312841,
+     "subs": 19100,
+     "viewsPerSub": 173.4,
+     "channel": "युगांतर स्टूडियोज़"
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "पितृ दोष कथा",
+   "pillar": "mythology-india",
+   "n": 4,
+   "medViewsPerDay": 12414,
+   "medViewsPerSub": 13.41,
+   "share100k": 1,
+   "share1M": 0.5,
+   "score": 3.157,
+   "trending": false,
+   "event": {
+    "id": "amavasya-2027-01-07",
+    "name": "Amavasya (No Moon)",
+    "date": "2027-01-07",
+    "uncertainDays": 0,
+    "publishBy": "2026-12-26"
+   },
+   "publishBy": "2026-12-26",
+   "examples": [
+    {
+     "title": "पितृपक्ष समाप्त होने से पहले जरूर सुनें यह कथा | भगवान विष्णु ने गरुड़ जी को बताया पितृधर्",
+     "url": "https://youtu.be/n1p-YB0mBlg",
+     "views": 979545,
+     "subs": 7610,
+     "viewsPerSub": 128.7,
+     "channel": "मोक्ष ज्योति "
+    },
+    {
+     "title": "भगवान श्रीहरि विष्णु ने गरुड़ को सुनाई पितृपक्ष की संपूर्ण कथा| Pitru Paksha Vrat Katha | ",
+     "url": "https://youtu.be/LB2kAj41XcQ",
+     "views": 1024424,
+     "subs": 44900,
+     "viewsPerSub": 22.8,
+     "channel": "Fakt Katha"
+    },
+    {
+     "title": "पितृ पक्ष की कथा 2026 | Pitru Paksha Katha 2026 | पितरों के तर्पण के लिए जरूर सुनें | श्रा",
+     "url": "https://youtu.be/wfNt0UkjcuI",
+     "views": 1263779,
+     "subs": 315000,
+     "viewsPerSub": 4,
+     "channel": "Aadi Purans "
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "महाभारत कथा",
+   "pillar": "mythology-india",
+   "n": 11,
+   "medViewsPerDay": 76589,
+   "medViewsPerSub": 106.81,
+   "share100k": 1,
+   "share1M": 1,
+   "score": 3.149,
+   "trending": false,
+   "event": null,
+   "publishBy": null,
+   "examples": [
+    {
+     "title": "कर्ण की चिता को धरती पर जगह क्यों नहीं मिली? | महाभारत",
+     "url": "https://youtu.be/u6ccN_tQH0I",
+     "views": 8261994,
+     "subs": 19100,
+     "viewsPerSub": 432.6,
+     "channel": "YugDarshanKathayein"
+    },
+    {
+     "title": "महाभारत के 3 ऐसे सबूत जो आज भी धरती पर मौजूद हैं 😱 !",
+     "url": "https://youtu.be/n-1nhX17SFQ",
+     "views": 3359454,
+     "subs": 9720,
+     "viewsPerSub": 345.6,
+     "channel": "Hindu gyans"
+    },
+    {
+     "title": "भीष्म की प्रतिज्ञा ने विवश कर दिया श्री कृष्ण को #indreshjimaharaj #shorts",
+     "url": "https://youtu.be/l6wWtBu_B1k",
+     "views": 3771409,
+     "subs": 19800,
+     "viewsPerSub": 190.5,
+     "channel": "STORY BELL"
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "शिवरात्रि कथा",
+   "pillar": "mythology-india",
+   "n": 13,
+   "medViewsPerDay": 39494,
+   "medViewsPerSub": 0.12,
+   "share100k": 1,
+   "share1M": 0.31,
+   "score": 3.121,
+   "trending": false,
+   "event": {
+    "id": "masik-shivratri-2027-01-06",
+    "name": "Masik Shivratri",
+    "date": "2027-01-06",
+    "uncertainDays": 0,
+    "publishBy": "2026-12-25"
+   },
+   "publishBy": "2026-12-25",
+   "examples": [
+    {
+     "title": "🔴 Live | शिव महापुराण कथा | प्रदीप मिश्रा सीहोर वाले | Shiv Mahapuran Katha | Pradeep Mis",
+     "url": "https://youtu.be/4EMOuwB4GyQ",
+     "views": 921687,
+     "subs": 41000,
+     "viewsPerSub": 22.5,
+     "channel": "प्रदीप मिश्रा live"
+    },
+    {
+     "title": "🔴 Live | शिव महापुराण कथा | प्रदीप मिश्रा सीहोर वाले | Shiv Mahapuran Katha | Pradeep Mis",
+     "url": "https://youtu.be/LNGna_XNjPg",
+     "views": 796463,
+     "subs": 35700,
+     "viewsPerSub": 22.3,
+     "channel": "PRADEEP MISHRA LIVE "
+    },
+    {
+     "title": "Day-01 | श्री शिव महापुराण कथा | पूज्य पंडित प्रदीप जी मिश्रा | बड़वानी, मध्य प्रदेश #shivp",
+     "url": "https://youtu.be/ezBXjWanI1c",
+     "views": 1257706,
+     "subs": 9080000,
+     "viewsPerSub": 0.1,
+     "channel": "Pandit Pradeep Ji Mishra Sehore Wale"
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "human behavior psychology hindi",
+   "pillar": "psychology",
+   "n": 6,
+   "medViewsPerDay": 90341,
+   "medViewsPerSub": 28.88,
+   "share100k": 1,
+   "share1M": 1,
+   "score": 3.073,
+   "trending": false,
+   "event": null,
+   "publishBy": null,
+   "examples": [
+    {
+     "title": "तुलना आपकी खुशी छीन लेती है #PsychologyFacts #HumanPsychology #HumanBehavior #MindFacts #L",
+     "url": "https://youtu.be/n5xkhnTXGUI",
+     "views": 2723712,
+     "subs": 27400,
+     "viewsPerSub": 99.4,
+     "channel": "Truth Deep"
+    },
+    {
+     "title": "3 Eye Contact Tricks That Show Confidence #mindset",
+     "url": "https://youtu.be/Zp6Z-OV8ibo",
+     "views": 6098441,
+     "subs": 63500,
+     "viewsPerSub": 96,
+     "channel": "S-MIND "
+    },
+    {
+     "title": "Why This Wolf Couldn't Stop Licking the Knife ! #psychology #humanbehavior #wolf",
+     "url": "https://youtu.be/-s6V9QSjbEM",
+     "views": 1935921,
+     "subs": 59700,
+     "viewsPerSub": 32.4,
+     "channel": "Thought Xchange"
+    }
+   ],
+   "pillarLabel": "Psychology (everyday mind, behaviour, relationships)"
+  },
+  {
+   "topic": "महाभारत कथा हिंदी",
+   "pillar": "mythology-india",
+   "n": 5,
+   "medViewsPerDay": 41321,
+   "medViewsPerSub": 106.81,
+   "share100k": 1,
+   "share1M": 1,
+   "score": 3.015,
+   "trending": false,
+   "event": null,
+   "publishBy": null,
+   "examples": [
+    {
+     "title": "रामायण Episode 237 | लक्ष्मण जी ने की सीता माता की रक्षा 🙏 | शूर्पणखा का क्रोध | Panchava",
+     "url": "https://youtu.be/D7Bs8JOQ5Lc",
+     "views": 1771997,
+     "subs": 2360,
+     "viewsPerSub": 750.9,
+     "channel": "Ramayan Anant Katha"
+    },
+    {
+     "title": "श्रीकृष्ण रथ से उतरे और अर्जुन का रथ जल गया! 😱 क्यों? | Mahabharat Katha #shorts",
+     "url": "https://youtu.be/QMvW207a3pA",
+     "views": 11688679,
+     "subs": 106000,
+     "viewsPerSub": 110.3,
+     "channel": "deva.toontales"
+    },
+    {
+     "title": "भीष्म पितामह को बाणों की सैया क्यों मिली? 😱 | कर्म का रहस्य #facts",
+     "url": "https://youtu.be/WNoHLJvjPtQ",
+     "views": 10264337,
+     "subs": 96100,
+     "viewsPerSub": 106.8,
+     "channel": "Panditflix "
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "शनि व्रत कथा",
+   "pillar": "mythology-india",
+   "n": 5,
+   "medViewsPerDay": 5631,
+   "medViewsPerSub": 22.79,
+   "share100k": 1,
+   "share1M": 0,
+   "score": 3.011,
+   "trending": false,
+   "event": {
+    "id": "shani-2026-12-26",
+    "name": "Saturday (Shani-vaar)",
+    "date": "2026-12-26",
+    "uncertainDays": 0,
+    "publishBy": "2026-12-21"
+   },
+   "publishBy": "2026-12-21",
+   "examples": [
+    {
+     "title": "करवा चौथ पर ज़रूर सुनें-श्री गणेश जी की कहानी | अंधी बुढ़िया की कथा|Ganesh Ji Ki Kahani#ka",
+     "url": "https://youtu.be/iqFVdheS7IQ",
+     "views": 142473,
+     "subs": 531,
+     "viewsPerSub": 268.3,
+     "channel": "Khutput TV"
+    },
+    {
+     "title": "मार्गशीर्ष (अगहन) मास उत्पन्ना एकादशी व्रत कथा | Utpanna Ekadashi Vrat Katha 2026",
+     "url": "https://youtu.be/tpcC-Xe8qNI",
+     "views": 572091,
+     "subs": 8400,
+     "viewsPerSub": 68.1,
+     "channel": " Amrit Dharmik Kathayen अमृत धार्मिक कथाएँ"
+    },
+    {
+     "title": "Devuthni Ekadashi~ देवउठनी एकादशी व्रत कथा~ Dev Uthani Ekadashi Ki Katha~ Ekadashi Vrat Ka",
+     "url": "https://youtu.be/4oECSt3Tk90",
+     "views": 172737,
+     "subs": 7580,
+     "viewsPerSub": 22.8,
+     "channel": "The Indian Taste and Culture "
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "egyptian mythology story hindi",
+   "pillar": "mythology-world",
+   "n": 4,
+   "medViewsPerDay": 45287,
+   "medViewsPerSub": 122.03,
+   "share100k": 1,
+   "share1M": 0.75,
+   "score": 2.971,
+   "trending": false,
+   "event": null,
+   "publishBy": null,
+   "examples": [
+    {
+     "title": "രാമനും സീതയും ഈജിപ്തിലും ഉണ്ടായിരുന്നോ? 😳 | Ramayana vs Egyptian Mythology",
+     "url": "https://youtu.be/AbnHWV0wrCs",
+     "views": 237861,
+     "subs": 358,
+     "viewsPerSub": 664.4,
+     "channel": "ayyo!"
+    },
+    {
+     "title": "This Ramayana Theory Will make You Speechless!🚩 | Jai Shree Ram 🙏| Part 2 | #ramayan #ja",
+     "url": "https://youtu.be/B8S5IMrAvrQ",
+     "views": 6033460,
+     "subs": 41800,
+     "viewsPerSub": 144.3,
+     "channel": "Got It"
+    },
+    {
+     "title": "The 7 Biggest Serpents in Mythology — The Last Has No End",
+     "url": "https://youtu.be/psSUcKziG3Y",
+     "views": 2692354,
+     "subs": 27000,
+     "viewsPerSub": 99.7,
+     "channel": "Hushsy"
+    }
+   ],
+   "pillarLabel": "World mythology (Greek, Norse, Egyptian, Mesopotamian, Japanese, Maya...)"
+  },
+  {
+   "topic": "psychology facts hindi",
+   "pillar": "psychology",
+   "n": 8,
+   "medViewsPerDay": 67749,
+   "medViewsPerSub": 13.46,
+   "share100k": 1,
+   "share1M": 0.75,
+   "score": 2.872,
+   "trending": false,
+   "event": null,
+   "publishBy": null,
+   "examples": [
+    {
+     "title": "Most Unfortunate Letters in Name Psychology 🫀🫂 #Shorts",
+     "url": "https://youtu.be/3LS6_nuhrio",
+     "views": 1893591,
+     "subs": 18100,
+     "viewsPerSub": 104.6,
+     "channel": "Explainora x"
+    },
+    {
+     "title": "3 Eye Contact Tricks That Show Confidence #mindset",
+     "url": "https://youtu.be/Zp6Z-OV8ibo",
+     "views": 6098441,
+     "subs": 63500,
+     "viewsPerSub": 96,
+     "channel": "S-MIND "
+    },
+    {
+     "title": "Class Mein Fake Friends Kaise Pehchane? 🧠🔥 | 3 Tests #shorts",
+     "url": "https://youtu.be/wYJtc7Bdb88",
+     "views": 1560524,
+     "subs": 42800,
+     "viewsPerSub": 36.5,
+     "channel": "Motivation Loop"
+    }
+   ],
+   "pillarLabel": "Psychology (everyday mind, behaviour, relationships)"
+  },
+  {
+   "topic": "विष्णु पुराण कथा",
+   "pillar": "mythology-india",
+   "n": 3,
+   "medViewsPerDay": 17101,
+   "medViewsPerSub": 147.34,
+   "share100k": 1,
+   "share1M": 1,
+   "score": 2.851,
+   "trending": false,
+   "event": null,
+   "publishBy": null,
+   "examples": [
+    {
+     "title": "मृत्यु के बाद आत्मा के साथ क्या होता है? गरुड़ पुराण का रहस्यमयी वर्णन 😱 | Garuda Purana",
+     "url": "https://youtu.be/_Rba-ITDUbo",
+     "views": 5602284,
+     "subs": 14500,
+     "viewsPerSub": 386.4,
+     "channel": "Sanatan love"
+    },
+    {
+     "title": "कथा मत्स्य अवतार की #मत्स्य_पुराण_कथा #विष्णुपुराण #भागवतकथा",
+     "url": "https://youtu.be/src2EpwUQDw",
+     "views": 1127156,
+     "subs": 7650,
+     "viewsPerSub": 147.3,
+     "channel": "धर्म ज्ञान भक्ति "
+    },
+    {
+     "title": "भृगु ऋषि ने भगवान विष्णु को लात क्यों मारी थी? 😱 माता लक्ष्मी का श्राप | Vishnu Bhrigu Ka",
+     "url": "https://youtu.be/29lTPSLnN1A",
+     "views": 1730992,
+     "subs": 83200,
+     "viewsPerSub": 20.8,
+     "channel": "Divya Drishti Katha\n\n"
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  },
+  {
+   "topic": "mind psychology facts",
+   "pillar": "psychology",
+   "n": 12,
+   "medViewsPerDay": 54570,
+   "medViewsPerSub": 16.1,
+   "share100k": 1,
+   "share1M": 0.75,
+   "score": 2.84,
+   "trending": false,
+   "event": null,
+   "publishBy": null,
+   "examples": [
+    {
+     "title": "Your Choices Reveal Your True Value 😈🧠 | Psychology Personality Test #Shorts #psychology",
+     "url": "https://youtu.be/G67UNsjpRSo",
+     "views": 2221272,
+     "subs": 42000,
+     "viewsPerSub": 52.9,
+     "channel": "DARK LINE X "
+    },
+    {
+     "title": "Girls Love #psychology #facts #shorts #ytshorts",
+     "url": "https://youtu.be/HvSimNdBYKk",
+     "views": 2524323,
+     "subs": 56500,
+     "viewsPerSub": 44.7,
+     "channel": "Mind Ki Psychology"
+    },
+    {
+     "title": "9 Psychology Facts About Sleep That Will Shock You",
+     "url": "https://youtu.be/IVZBsiAZ7yM",
+     "views": 2901547,
+     "subs": 88400,
+     "viewsPerSub": 32.8,
+     "channel": "Daily Reminderr2"
+    }
+   ],
+   "pillarLabel": "Psychology (everyday mind, behaviour, relationships)"
+  },
+  {
+   "topic": "महाभारत कथा भाग 1",
+   "pillar": "mythology-india",
+   "n": 4,
+   "medViewsPerDay": 21895,
+   "medViewsPerSub": 114.92,
+   "share100k": 1,
+   "share1M": 0.75,
+   "score": 2.808,
+   "trending": false,
+   "event": null,
+   "publishBy": null,
+   "examples": [
+    {
+     "title": "रामायण Episode 237 | लक्ष्मण जी ने की सीता माता की रक्षा 🙏 | शूर्पणखा का क्रोध | Panchava",
+     "url": "https://youtu.be/D7Bs8JOQ5Lc",
+     "views": 1771997,
+     "subs": 2360,
+     "viewsPerSub": 750.9,
+     "channel": "Ramayan Anant Katha"
+    },
+    {
+     "title": "शूर्पणखा का घमंड टूटा | रामायण | सीता माता की रक्षा 🚩",
+     "url": "https://youtu.be/NDBQVHlbgtI",
+     "views": 2796955,
+     "subs": 16300,
+     "viewsPerSub": 171.6,
+     "channel": "Bhagwan Tales"
+    },
+    {
+     "title": "1 minute me Mahabharat khatam kar deta ye yoddha! 🔥 #khatushyam",
+     "url": "https://youtu.be/s5Yw3yWJuvE",
+     "views": 972679,
+     "subs": 16700,
+     "viewsPerSub": 58.2,
+     "channel": "DarkmoorMystery"
+    }
+   ],
+   "pillarLabel": "Indian mythology (all traditions, not one god)"
+  }
+ ],
+ "trending_now_india": [
+  {
+   "title": "ಡಿಸೆಂಬರ್",
+   "traffic": "200+"
+  },
+  {
+   "title": "sta vs hea",
+   "traffic": "1000+"
+  },
+  {
+   "title": "parliament winter session 2026",
+   "traffic": "1000+"
+  },
+  {
+   "title": "ഒമാന്",
+   "traffic": "200+"
+  },
+  {
+   "title": "ರಾಮಲಿಂಗ ರೆಡ್ಡಿ",
+   "traffic": "200+"
+  },
+  {
+   "title": "ರಿಲಯನ್ಸ್ ಜಿಯೋ",
+   "traffic": "200+"
+  },
+  {
+   "title": "michael neser",
+   "traffic": "5000+"
+  },
+  {
+   "title": "सीमा सुरक्षा बल",
+   "traffic": "200+"
+  },
+  {
+   "title": "വില",
+   "traffic": "1000+"
+  },
+  {
+   "title": "aus vs nz test",
+   "traffic": "2000+"
+  }
+ ],
+ "events": [
+  {
+   "id": "dattatreya",
+   "name": "Dattatreya Jayanti",
+   "date": "2026-12-23",
+   "uncertain_days": 1
+  },
+  {
+   "id": "purnima-2026-12-23",
+   "name": "Purnima (Full Moon)",
+   "date": "2026-12-23",
+   "uncertain_days": 0
+  },
+  {
+   "id": "shani-2026-12-26",
+   "name": "Saturday (Shani-vaar)",
+   "date": "2026-12-26",
+   "uncertain_days": 0
+  },
+  {
+   "id": "shani-2027-01-02",
+   "name": "Saturday (Shani-vaar)",
+   "date": "2027-01-02",
+   "uncertain_days": 0
+  },
+  {
+   "id": "ekadashi-2027-01-03",
+   "name": "Krishna Ekadashi",
+   "date": "2027-01-03",
+   "uncertain_days": 0
+  },
+  {
+   "id": "masik-shivratri-2027-01-06",
+   "name": "Masik Shivratri",
+   "date": "2027-01-06",
+   "uncertain_days": 0
+  },
+  {
+   "id": "amavasya-2027-01-07",
+   "name": "Amavasya (No Moon)",
+   "date": "2027-01-07",
+   "uncertain_days": 0
+  },
+  {
+   "id": "shani-2027-01-09",
+   "name": "Saturday (Shani-vaar)",
+   "date": "2027-01-09",
+   "uncertain_days": 0
+  },
+  {
+   "id": "makar-sankranti",
+   "name": "Makar Sankranti",
+   "date": "2027-01-14",
+   "uncertain_days": 1
+  },
+  {
+   "id": "shani-2027-01-16",
+   "name": "Saturday (Shani-vaar)",
+   "date": "2027-01-16",
+   "uncertain_days": 0
+  }
+ ],
+ "errors": [
+  "mythology-india: instagram @storieswithvishal: Invalid user id"
+ ],
+ "method": "Per pillar: seed queries are expanded every run with Google's live autocomplete suggestions (real search demand, not a fixed list). YouTube = official Data API outlier ratio. Instagram = real competitor accounts via Graph API. Facebook = proxy (no public API). Google Trends daily RSS cross-referenced for timeliness. Survivorship bias and competition are not measured; this ranks demand signals, it does not predict virality."
+}
