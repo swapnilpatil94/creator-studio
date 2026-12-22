@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-21T09:24:38.060Z",
+ "generated": "2026-12-22T09:22:00.785Z",
  "mode": "remote",
- "from": "2026-12-21",
+ "from": "2026-12-22",
  "days": [
-  {
-   "date": "2026-12-21",
-   "cards": [
-    {
-     "id": "w401edb57",
-     "slug": "sita-lava-kusha-uttara-kanda",
-     "title": "सीता का दूसरा वनवास: जो कथा बहुत कम सुनाई जाती है",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-22",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2027-01-04",
+   "cards": [
+    {
+     "id": "w75103d51",
+     "slug": "vali-ravana-armpit",
+     "title": "वालि की बग़ल में दबा रावण: जब लंका का राजा एक कैदी बना",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-21",
    "2026-12-22",
    "2026-12-23",
    "2026-12-24",
    "2026-12-25",
    "2026-12-26",
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-28"
   ],
   "ok": false
  }
