@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-23T08:58:56.609Z",
+ "generated": "2026-12-24T09:08:37.469Z",
  "mode": "remote",
- "from": "2026-12-23",
+ "from": "2026-12-24",
  "days": [
-  {
-   "date": "2026-12-23",
-   "cards": [
-    {
-     "id": "wf17707bb",
-     "slug": "singhasan-battisi-bhoj",
-     "title": "बत्तीस पुतलियाँ और राजा भोज का सिंहासन",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-24",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2027-01-06",
+   "cards": [
+    {
+     "id": "w248a8cb8",
+     "slug": "vyasa-brings-dead-warriors-back",
+     "title": "एक रात के लिए गंगा से लौटे मरे हुए योद्धा",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-23",
    "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "ok": false
  }
