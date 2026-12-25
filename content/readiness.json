@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-24T09:08:37.469Z",
+ "generated": "2026-12-25T09:20:26.292Z",
  "mode": "remote",
- "from": "2026-12-24",
+ "from": "2026-12-25",
  "days": [
-  {
-   "date": "2026-12-24",
-   "cards": [
-    {
-     "id": "w682e9b37",
-     "slug": "ahalya-not-stone-valmiki",
-     "title": "क्या अहल्या सचमुच पत्थर बनी थीं? वाल्मीकि क्या कहते हैं",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-25",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2027-01-07",
+   "cards": [
+    {
+     "id": "wab86bc39",
+     "slug": "kartavirya-captures-ravana",
+     "title": "हज़ार भुजाओं वाले राजा के क़ैदख़ाने में रावण",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "ok": false
  }
