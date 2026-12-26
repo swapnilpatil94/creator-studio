@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-25T09:20:26.292Z",
+ "generated": "2026-12-26T08:54:35.949Z",
  "mode": "remote",
- "from": "2026-12-25",
+ "from": "2026-12-26",
  "days": [
-  {
-   "date": "2026-12-25",
-   "cards": [
-    {
-     "id": "w47f85e7b",
-     "slug": "norse-thor-utgard-illusion",
-     "title": "थोर तीन मुकाबले क्यों हारा? वे असल में क्या थे",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-26",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2027-01-08",
+   "cards": [
+    {
+     "id": "w73e229da",
+     "slug": "greek-ixion-wheel",
+     "title": "इक्सियोन: देवताओं की मेज़ से आग के पहिये तक",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-25",
    "2026-12-26",
    "2026-12-27",
    "2026-12-28",
    "2026-12-29",
    "2026-12-30",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-01"
   ],
   "ok": false
  }
