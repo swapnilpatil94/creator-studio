@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-26T08:54:35.949Z",
+ "generated": "2026-12-27T09:12:41.830Z",
  "mode": "remote",
- "from": "2026-12-26",
+ "from": "2026-12-27",
  "days": [
-  {
-   "date": "2026-12-26",
-   "cards": [
-    {
-     "id": "wec3f0b07",
-     "slug": "ghatotkacha-night-karna-shakti",
-     "title": "घटोत्कच की वह रात: जब कृष्ण मुस्कुराए और पांडव रोए",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-27",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2027-01-09",
+   "cards": [
+    {
+     "id": "w5637781f",
+     "slug": "gandhari-hundred-pots",
+     "title": "गांधारी के सौ पुत्र कैसे जन्मे? घड़ों की कथा",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-26",
    "2026-12-27",
    "2026-12-28",
    "2026-12-29",
    "2026-12-30",
    "2026-12-31",
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
   "ok": false
  }
