@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-27T09:12:41.830Z",
+ "generated": "2026-12-28T10:07:44.388Z",
  "mode": "remote",
- "from": "2026-12-27",
+ "from": "2026-12-28",
  "days": [
-  {
-   "date": "2026-12-27",
-   "cards": [
-    {
-     "id": "w77ea1971",
-     "slug": "africa-obatala-makes-humans",
-     "title": "ओबाटाला ने इंसान बनाते समय पाम की शराब क्यों पी ली?",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-28",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2027-01-10",
+   "cards": [
+    {
+     "id": "w4dc37991",
+     "slug": "persia-rostam-sohrab",
+     "title": "रुस्तम ने अपने ही बेटे सोहराब को क्यों मार दिया?",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-27",
    "2026-12-28",
    "2026-12-29",
    "2026-12-30",
    "2026-12-31",
    "2027-01-01",
-   "2027-01-02"
+   "2027-01-02",
+   "2027-01-03"
   ],
   "ok": false
  }
