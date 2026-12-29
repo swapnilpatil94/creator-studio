@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-28T10:07:44.388Z",
+ "generated": "2026-12-29T09:52:00.594Z",
  "mode": "remote",
- "from": "2026-12-28",
+ "from": "2026-12-29",
  "days": [
-  {
-   "date": "2026-12-28",
-   "cards": [
-    {
-     "id": "w3a9c59c1",
-     "slug": "urmila-fourteen-year-sleep",
-     "title": "उर्मिला की चौदह साल की नींद",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-29",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2027-01-11",
+   "cards": [
+    {
+     "id": "w276a5710",
+     "slug": "kaikeyi-two-boons-origin",
+     "title": "कैकेयी के दो वरदान: असली कहानी युद्ध के मैदान से शुरू होती है",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-28",
    "2026-12-29",
    "2026-12-30",
    "2026-12-31",
    "2027-01-01",
    "2027-01-02",
-   "2027-01-03"
+   "2027-01-03",
+   "2027-01-04"
   ],
   "ok": false
  }
