@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-29T09:52:00.594Z",
+ "generated": "2026-12-30T09:42:46.651Z",
  "mode": "remote",
- "from": "2026-12-29",
+ "from": "2026-12-30",
  "days": [
-  {
-   "date": "2026-12-29",
-   "cards": [
-    {
-     "id": "wbbd9ef28",
-     "slug": "egypt-isis-name-of-ra",
-     "title": "इसिस ने सूर्य देव का गुप्त नाम कैसे चुराया?",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-30",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2027-01-12",
+   "cards": [
+    {
+     "id": "we7a1bdcf",
+     "slug": "greek-cassandra-curse",
+     "title": "कैसेंड्रा: जिसकी हर भविष्यवाणी सच हुई पर किसी ने नहीं मानी",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-29",
    "2026-12-30",
    "2026-12-31",
    "2027-01-01",
    "2027-01-02",
    "2027-01-03",
-   "2027-01-04"
+   "2027-01-04",
+   "2027-01-05"
   ],
   "ok": false
  }
