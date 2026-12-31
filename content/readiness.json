@@ -1,34 +1,8 @@
 {
- "generated": "2026-12-30T09:42:46.651Z",
+ "generated": "2026-12-31T09:43:42.475Z",
  "mode": "remote",
- "from": "2026-12-30",
+ "from": "2026-12-31",
  "days": [
-  {
-   "date": "2026-12-30",
-   "cards": [
-    {
-     "id": "wc9a1c9d8",
-     "slug": "ashwatthama-shiva-gate",
-     "title": "अश्वत्थामा की वह रात: द्वार पर खड़ा भयानक पुरुष कौन था?",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2026-12-31",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2027-01-13",
+   "cards": [
+    {
+     "id": "w54fbd63a",
+     "slug": "shakuni-dice-father-bones",
+     "title": "शकुनि के पासे: पिता की हड्डियों से बने थे?",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2026-12-30",
    "2026-12-31",
    "2027-01-01",
    "2027-01-02",
    "2027-01-03",
    "2027-01-04",
-   "2027-01-05"
+   "2027-01-05",
+   "2027-01-06"
   ],
   "ok": false
  }
