@@ -1,34 +1,8 @@
 {
- "generated": "2027-01-01T10:01:38.087Z",
+ "generated": "2027-01-02T09:41:25.400Z",
  "mode": "remote",
- "from": "2027-01-01",
+ "from": "2027-01-02",
  "days": [
-  {
-   "date": "2027-01-01",
-   "cards": [
-    {
-     "id": "w9ab08c73",
-     "slug": "greek-pandora-hope",
-     "title": "पैंडोरा के घड़े में आख़िर में 'आशा' क्यों बची?",
-     "format": "short",
-     "time": "19:00",
-     "gates": {
-      "script": true,
-      "shipped": false,
-      "scheduled": false
-     },
-     "ready": false,
-     "problems": [
-      "not shipped to GitHub (no release with the mp4)"
-     ],
-     "warnings": [
-      "YouTube upload not scheduled"
-     ]
-    }
-   ],
-   "ready": false,
-   "empty": false
-  },
   {
    "date": "2027-01-02",
    "cards": [
@@ -366,6 +340,32 @@
    ],
    "ready": false,
    "empty": false
+  },
+  {
+   "date": "2027-01-15",
+   "cards": [
+    {
+     "id": "w0d13b7db",
+     "slug": "mesopotamia-gilgamesh-plant",
+     "title": "गिलगमेश: दुनिया की सबसे पुरानी कहानी, अमरता का पौधा साँप ने क्यों ले लिया?",
+     "format": "short",
+     "time": "19:00",
+     "gates": {
+      "script": true,
+      "shipped": false,
+      "scheduled": false
+     },
+     "ready": false,
+     "problems": [
+      "not shipped to GitHub (no release with the mp4)"
+     ],
+     "warnings": [
+      "YouTube upload not scheduled"
+     ]
+    }
+   ],
+   "ready": false,
+   "empty": false
   }
  ],
  "need": 7,
@@ -373,13 +373,13 @@
   "needed": 7,
   "ready": 0,
   "missing": [
-   "2027-01-01",
    "2027-01-02",
    "2027-01-03",
    "2027-01-04",
    "2027-01-05",
    "2027-01-06",
-   "2027-01-07"
+   "2027-01-07",
+   "2027-01-08"
   ],
   "ok": false
  }
